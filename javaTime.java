@@ -425,7 +425,7 @@ class ColumboCountdown {
 			episodes.add(Box.createVerticalStrut(10));
 			episodes.add(laterOn);
 			content.add(episodes, BorderLayout.CENTER);
-			JLabel site = label("k-zimny.github.io/columbo-clock", Font.PLAIN, 14, new Color(0x235378));
+			JLabel site = label("Github", Font.PLAIN, 14, new Color(0x235378));
 			site.setCursor(Cursor.getPredefinedCursor(Cursor.HAND_CURSOR));
 			site.addMouseListener(new MouseAdapter() {
 				@Override
@@ -433,7 +433,7 @@ class ColumboCountdown {
 					if (!Desktop.isDesktopSupported())
 						return;
 					try {
-						Desktop.getDesktop().browse(URI.create("https://k-zimny.github.io/columbo-clock/"));
+						Desktop.getDesktop().browse(URI.create("https://github.com/K-Zimny/columbo-clock"));
 					} catch (IOException ignored) {
 						// Opening the browser is optional.
 					}
