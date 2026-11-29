@@ -187,6 +187,8 @@ class ColumboCountdown {
 	private static final Color BACKGROUND = new Color(0xE9DFD0);
 	private static final Color INK = new Color(0x18212C);
 	private static final Color SECONDARY = new Color(0x384757);
+	private static final int STILL_WIDTH = 196;
+	private static final int STILL_HEIGHT = 110;
 
 	private static final String UI_FONT = chooseFont();
 
@@ -207,10 +209,9 @@ class ColumboCountdown {
 		return label;
 	}
 
-	/** Scales a still to the text column height while keeping aspect ratio. */
+	/** Fixed-size still; source photos are cropped to fill the same box. */
 	private static final class FittedStill extends JComponent {
 		private BufferedImage image;
-		private int targetHeight;
 
 		void setImage(BufferedImage image) {
 			this.image = image;
@@ -219,24 +220,9 @@ class ColumboCountdown {
 			repaint();
 		}
 
-		void fitTo(int height) {
-			targetHeight = Math.max(0, height);
-			revalidate();
-			repaint();
-		}
-
-		private int fittedWidth(int height) {
-			if (image == null || height <= 0)
-				return 0;
-			return Math.max(1, (int) Math.round(image.getWidth() * (height / (double) image.getHeight())));
-		}
-
 		@Override
 		public Dimension getPreferredSize() {
-			if (image == null)
-				return new Dimension(0, 0);
-			int height = targetHeight > 0 ? targetHeight : 160;
-			return new Dimension(fittedWidth(height), height);
+			return new Dimension(STILL_WIDTH, STILL_HEIGHT);
 		}
 
 		@Override
@@ -251,14 +237,19 @@ class ColumboCountdown {
 
 		@Override
 		protected void paintComponent(Graphics g) {
-			if (image == null || getHeight() <= 0)
+			if (image == null || getWidth() <= 0 || getHeight() <= 0)
 				return;
-			int height = getHeight();
-			int width = fittedWidth(height);
+			int boxW = getWidth();
+			int boxH = getHeight();
+			double scale = Math.max(boxW / (double) image.getWidth(), boxH / (double) image.getHeight());
+			int drawW = Math.max(1, (int) Math.round(image.getWidth() * scale));
+			int drawH = Math.max(1, (int) Math.round(image.getHeight() * scale));
+			int x = (boxW - drawW) / 2;
+			int y = (boxH - drawH) / 2;
 			Graphics2D g2 = (Graphics2D) g.create();
 			g2.setRenderingHint(RenderingHints.KEY_INTERPOLATION, RenderingHints.VALUE_INTERPOLATION_BILINEAR);
 			g2.setRenderingHint(RenderingHints.KEY_RENDERING, RenderingHints.VALUE_RENDER_QUALITY);
-			g2.drawImage(image, 0, 0, width, height, null);
+			g2.drawImage(image, x, y, drawW, drawH, null);
 			g2.dispose();
 		}
 	}
@@ -308,7 +299,10 @@ class ColumboCountdown {
 			});
 			add(text, BorderLayout.CENTER);
 			still.setVisible(false);
-			add(still, BorderLayout.WEST);
+			JPanel stillHolder = new JPanel(new BorderLayout());
+			stillHolder.setOpaque(false);
+			stillHolder.add(still, BorderLayout.NORTH);
+			add(stillHolder, BorderLayout.WEST);
 		}
 
 		@Override
@@ -328,7 +322,6 @@ class ColumboCountdown {
 				setPageLink("");
 				metadata.setText("");
 				synopsis.setText("");
-				fitStill();
 				return;
 			}
 			title.setText(details != null ? details.title()
@@ -353,12 +346,10 @@ class ColumboCountdown {
 			int wrapWidth = synopsis.getPreferredSize().width;
 			synopsis.setSize(wrapWidth, Short.MAX_VALUE);
 			synopsis.setCaretPosition(0);
-			fitStill();
 		}
 
 		void setStill(BufferedImage image) {
 			still.setImage(image);
-			fitStill();
 		}
 
 		private void setPageLink(String url) {
@@ -382,10 +373,6 @@ class ColumboCountdown {
 			else
 				attributes.put(TextAttribute.UNDERLINE, TextAttribute.UNDERLINE_ON);
 			title.setFont(title.getFont().deriveFont(attributes));
-		}
-
-		private void fitStill() {
-			still.fitTo(Math.max(text.getPreferredSize().height, synopsis.getPreferredSize().height));
 		}
 	}
 
@@ -438,7 +425,25 @@ class ColumboCountdown {
 			episodes.add(Box.createVerticalStrut(10));
 			episodes.add(laterOn);
 			content.add(episodes, BorderLayout.CENTER);
-			content.add(status, BorderLayout.SOUTH);
+			JLabel site = label("k-zimny.github.io/columbo-clock", Font.PLAIN, 14, new Color(0x235378));
+			site.setCursor(Cursor.getPredefinedCursor(Cursor.HAND_CURSOR));
+			site.addMouseListener(new MouseAdapter() {
+				@Override
+				public void mouseClicked(MouseEvent event) {
+					if (!Desktop.isDesktopSupported())
+						return;
+					try {
+						Desktop.getDesktop().browse(URI.create("https://k-zimny.github.io/columbo-clock/"));
+					} catch (IOException ignored) {
+						// Opening the browser is optional.
+					}
+				}
+			});
+			JPanel footer = new JPanel(new BorderLayout(0, 2));
+			footer.setOpaque(false);
+			footer.add(status, BorderLayout.NORTH);
+			footer.add(site, BorderLayout.SOUTH);
+			content.add(footer, BorderLayout.SOUTH);
 			frame.setContentPane(content);
 			frame.setDefaultCloseOperation(JFrame.DISPOSE_ON_CLOSE);
 			frame.addWindowListener(new WindowAdapter() {

@@ -41,6 +41,15 @@ h1 {
   font-size: 0.95rem;
 }
 
+#github {
+  margin: 6px 0 0;
+  font-size: 0.95rem;
+}
+
+#github a {
+  color: var(--heading);
+}
+
 #cards {
   display: flex;
   flex-direction: column;
