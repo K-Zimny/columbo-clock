@@ -1,0 +1,2393 @@
+[
+    {
+        "id": 42867,
+        "url": "https://www.tvmaze.com/episodes/42867/columbo-1968-02-20-prescription-murder",
+        "name": "Prescription: Murder",
+        "season": 1968,
+        "seasonNumber": 0,
+        "number": 1,
+        "type": "regular",
+        "airdate": "1968-02-20",
+        "airtime": "12:00",
+        "airstamp": "1968-02-20T17:00:00+00:00",
+        "runtime": 120,
+        "rating": {
+            "average": 8.1
+        },
+        "image": {
+            "medium": "https://static.tvmaze.com/uploads/images/medium_landscape/342/857435.jpg",
+            "original": "https://static.tvmaze.com/uploads/images/original_untouched/342/857435.jpg"
+        },
+        "summary": "Columbo's first mystery pits him against a cheating doctor out to get rid of his wife in favor of his young, pretty actress girlfriend.",
+        "aiDescription": "A cheating psychiatrist murders his wife so he can be with his young actress girlfriend, then builds a careful alibi. Lt. Columbo is not convinced.",
+        "epg": {
+            "title": "Prescription: Murder",
+            "desc": "Despite an alibi, Lt. Columbo (Peter Falk) thinks that a smooth Hollywood psychiatrist (Gene Barry) has killed his wife."
+        },
+        "_links": {
+            "self": {
+                "href": "https://api.tvmaze.com/episodes/42867"
+            },
+            "show": {
+                "href": "https://api.tvmaze.com/shows/466",
+                "name": "Columbo"
+            }
+        }
+    },
+    {
+        "id": 42868,
+        "url": "https://www.tvmaze.com/episodes/42868/columbo-1971-03-01-ransom-for-a-dead-man",
+        "name": "Ransom for a Dead Man",
+        "season": 1971,
+        "seasonNumber": 0,
+        "number": 2,
+        "type": "regular",
+        "airdate": "1971-03-01",
+        "airtime": "12:00",
+        "airstamp": "1971-03-01T17:00:00+00:00",
+        "runtime": 120,
+        "rating": {
+            "average": 9
+        },
+        "image": {
+            "medium": "https://static.tvmaze.com/uploads/images/medium_landscape/342/857467.jpg",
+            "original": "https://static.tvmaze.com/uploads/images/original_untouched/342/857467.jpg"
+        },
+        "summary": "A brilliant tort attorney gets rid of her boring husband by faking his kidnapping and keeping the ransom. The FBI may be fooled, but not Columbo.",
+        "aiDescription": "A brilliant attorney fakes her husband's kidnapping and keeps the ransom. The FBI may be fooled, but Columbo is not.",
+        "_links": {
+            "self": {
+                "href": "https://api.tvmaze.com/episodes/42868"
+            },
+            "show": {
+                "href": "https://api.tvmaze.com/shows/466",
+                "name": "Columbo"
+            }
+        }
+    },
+    {
+        "id": 42800,
+        "url": "https://www.tvmaze.com/episodes/42800/columbo-1971-09-15-murder-by-the-book",
+        "name": "Murder by the Book",
+        "season": 1971,
+        "seasonNumber": 1,
+        "number": 1,
+        "type": "regular",
+        "airdate": "1971-09-15",
+        "airtime": "12:00",
+        "airstamp": "1971-09-15T16:00:00+00:00",
+        "runtime": 90,
+        "rating": {
+            "average": 9.4
+        },
+        "image": {
+            "medium": "https://static.tvmaze.com/uploads/images/medium_landscape/343/859207.jpg",
+            "original": "https://static.tvmaze.com/uploads/images/original_untouched/343/859207.jpg"
+        },
+        "summary": "When one member of a mystery writing team wants to break from his less talented partner, he becomes the victim in a real-life murder mystery.",
+        "aiDescription": "When one half of a mystery-writing team wants to dissolve the partnership, his less talented partner turns the split into a real murder. Columbo has to outthink a man who writes perfect crimes for a living.",
+        "_links": {
+            "self": {
+                "href": "https://api.tvmaze.com/episodes/42800"
+            },
+            "show": {
+                "href": "https://api.tvmaze.com/shows/466",
+                "name": "Columbo"
+            }
+        }
+    },
+    {
+        "id": 42801,
+        "url": "https://www.tvmaze.com/episodes/42801/columbo-1971-10-06-death-lends-a-hand",
+        "name": "Death Lends a Hand",
+        "season": 1971,
+        "seasonNumber": 1,
+        "number": 2,
+        "type": "regular",
+        "airdate": "1971-10-06",
+        "airtime": "12:00",
+        "airstamp": "1971-10-06T16:00:00+00:00",
+        "runtime": 90,
+        "rating": {
+            "average": 9
+        },
+        "image": {
+            "medium": "https://static.tvmaze.com/uploads/images/medium_landscape/343/859912.jpg",
+            "original": "https://static.tvmaze.com/uploads/images/original_untouched/343/859912.jpg"
+        },
+        "summary": "When the CEO of a private detective agency threatens the wife of a publisher with blackmail and she threatens to expose him, he accidentally kills her.",
+        "aiDescription": "The CEO of a private detective agency tries to blackmail a publisher's wife, then accidentally kills her when she threatens to expose him. Columbo picks apart an investigator who should have known how to cover his tracks.",
+        "_links": {
+            "self": {
+                "href": "https://api.tvmaze.com/episodes/42801"
+            },
+            "show": {
+                "href": "https://api.tvmaze.com/shows/466",
+                "name": "Columbo"
+            }
+        }
+    },
+    {
+        "id": 42802,
+        "url": "https://www.tvmaze.com/episodes/42802/columbo-1971-10-27-dead-weight",
+        "name": "Dead Weight",
+        "season": 1971,
+        "seasonNumber": 1,
+        "number": 3,
+        "type": "regular",
+        "airdate": "1971-10-27",
+        "airtime": "12:00",
+        "airstamp": "1971-10-27T16:00:00+00:00",
+        "runtime": 90,
+        "rating": {
+            "average": 9
+        },
+        "image": {
+            "medium": "https://static.tvmaze.com/uploads/images/medium_landscape/344/860833.jpg",
+            "original": "https://static.tvmaze.com/uploads/images/original_untouched/344/860833.jpg"
+        },
+        "summary": "A war hero shoots and kills his business partner; an easily manipulated young divorcee is the only witness.",
+        "aiDescription": "A decorated war hero shoots his business partner, and the only witness is a young divorcee he can easily manipulate. Columbo is not as impressed by medals as everyone else.",
+        "_links": {
+            "self": {
+                "href": "https://api.tvmaze.com/episodes/42802"
+            },
+            "show": {
+                "href": "https://api.tvmaze.com/shows/466",
+                "name": "Columbo"
+            }
+        }
+    },
+    {
+        "id": 42803,
+        "url": "https://www.tvmaze.com/episodes/42803/columbo-1971-11-17-suitable-for-framing",
+        "name": "Suitable for Framing",
+        "season": 1971,
+        "seasonNumber": 1,
+        "number": 4,
+        "type": "regular",
+        "airdate": "1971-11-17",
+        "airtime": "12:00",
+        "airstamp": "1971-11-17T17:00:00+00:00",
+        "runtime": 90,
+        "rating": {
+            "average": 9.5
+        },
+        "image": {
+            "medium": "https://static.tvmaze.com/uploads/images/medium_landscape/344/861516.jpg",
+            "original": "https://static.tvmaze.com/uploads/images/original_untouched/344/861516.jpg"
+        },
+        "summary": "A wealthy art collector is murdered, and all signs point to a robbery gone wrong. But the nephew's alibi is a little too convenient, and Columbo pulls a fast one to ferret out the killer.",
+        "aiDescription": "A wealthy art collector is murdered in what looks like a robbery gone wrong, and his nephew's alibi is a little too convenient. Columbo pulls a fast one to ferret out the killer.",
+        "_links": {
+            "self": {
+                "href": "https://api.tvmaze.com/episodes/42803"
+            },
+            "show": {
+                "href": "https://api.tvmaze.com/shows/466",
+                "name": "Columbo"
+            }
+        }
+    },
+    {
+        "id": 42804,
+        "url": "https://www.tvmaze.com/episodes/42804/columbo-1971-12-15-lady-in-waiting",
+        "name": "Lady in Waiting",
+        "season": 1971,
+        "seasonNumber": 1,
+        "number": 5,
+        "type": "regular",
+        "airdate": "1971-12-15",
+        "airtime": "12:00",
+        "airstamp": "1971-12-15T17:00:00+00:00",
+        "runtime": 90,
+        "rating": {
+            "average": 9.5
+        },
+        "image": {
+            "medium": "https://static.tvmaze.com/uploads/images/medium_landscape/344/861536.jpg",
+            "original": "https://static.tvmaze.com/uploads/images/original_untouched/344/861536.jpg"
+        },
+        "summary": "A mousy heiress murders her brother, pretending she thought he was a burglar. Lt. Columbo unravels her alibi.",
+        "aiDescription": "A mousy heiress murders her brother and pretends she thought he was a burglar. Columbo unravels the alibi of a woman who has been underestimated her whole life.",
+        "_links": {
+            "self": {
+                "href": "https://api.tvmaze.com/episodes/42804"
+            },
+            "show": {
+                "href": "https://api.tvmaze.com/shows/466",
+                "name": "Columbo"
+            }
+        }
+    },
+    {
+        "id": 42805,
+        "url": "https://www.tvmaze.com/episodes/42805/columbo-1972-01-19-short-fuse",
+        "name": "Short Fuse",
+        "season": 1972,
+        "seasonNumber": 1,
+        "number": 6,
+        "type": "regular",
+        "airdate": "1972-01-19",
+        "airtime": "12:00",
+        "airstamp": "1972-01-19T17:00:00+00:00",
+        "runtime": 90,
+        "rating": {
+            "average": 9.1
+        },
+        "image": {
+            "medium": "https://static.tvmaze.com/uploads/images/medium_landscape/344/862217.jpg",
+            "original": "https://static.tvmaze.com/uploads/images/original_untouched/344/862217.jpg"
+        },
+        "summary": "Pressured to give up his birthright, a chemical company heir enacts a clever plan to get rid of his blackmailing uncle and take over the family business. But Lt. Columbo suspects the man's death was not just a tragic accident.",
+        "aiDescription": "A chemical-company heir, pressured to give up his birthright, kills his blackmailing uncle with a car-phone explosion and makes it look like an accident. Columbo suspects the death was anything but tragic chance.",
+        "epg": {
+            "title": "Columbo",
+            "desc": "An explosion kills an executive as he calls his wife from a car phone, and suspicion falls on a company attorney."
+        },
+        "_links": {
+            "self": {
+                "href": "https://api.tvmaze.com/episodes/42805"
+            },
+            "show": {
+                "href": "https://api.tvmaze.com/shows/466",
+                "name": "Columbo"
+            }
+        }
+    },
+    {
+        "id": 42806,
+        "url": "https://www.tvmaze.com/episodes/42806/columbo-1972-02-09-blueprint-for-murder",
+        "name": "Blueprint for Murder",
+        "season": 1972,
+        "seasonNumber": 1,
+        "number": 7,
+        "type": "regular",
+        "airdate": "1972-02-09",
+        "airtime": "12:00",
+        "airstamp": "1972-02-09T17:00:00+00:00",
+        "runtime": 90,
+        "rating": {
+            "average": 9.3
+        },
+        "image": {
+            "medium": "https://static.tvmaze.com/uploads/images/medium_landscape/344/862249.jpg",
+            "original": "https://static.tvmaze.com/uploads/images/original_untouched/344/862249.jpg"
+        },
+        "summary": "Elliot Markham, a brilliant architect and con-man, murders a Texas millionaire and hides his body in order to keep his visionary construction project financed.",
+        "aiDescription": "Architect and con man Elliot Markham murders a Texas millionaire and hides the body so his building project stays financed. Columbo excavates the newly poured foundation looking for a corpse.",
+        "epg": {
+            "title": "Columbo",
+            "desc": "Columbo excavates the area surrounding the newly poured foundation of a building to search for a corpse."
+        },
+        "_links": {
+            "self": {
+                "href": "https://api.tvmaze.com/episodes/42806"
+            },
+            "show": {
+                "href": "https://api.tvmaze.com/shows/466",
+                "name": "Columbo"
+            }
+        }
+    },
+    {
+        "id": 42807,
+        "url": "https://www.tvmaze.com/episodes/42807/columbo-1972-09-17-etude-in-black",
+        "name": "Étude in Black",
+        "season": 1972,
+        "seasonNumber": 2,
+        "number": 1,
+        "type": "regular",
+        "airdate": "1972-09-17",
+        "airtime": "12:00",
+        "airstamp": "1972-09-17T16:00:00+00:00",
+        "runtime": 120,
+        "rating": {
+            "average": 9.2
+        },
+        "image": {
+            "medium": "https://static.tvmaze.com/uploads/images/medium_landscape/345/864195.jpg",
+            "original": "https://static.tvmaze.com/uploads/images/original_untouched/345/864195.jpg"
+        },
+        "summary": "A ruthless conductor murders the gifted pianist with whom he is having an affair. Lt. Columbo is on the case.",
+        "aiDescription": "A famous conductor murders the gifted pianist who is also his mistress after she threatens to tell his wife. Columbo follows the music, and the lies, back to the maestro.",
+        "epg": {
+            "title": "Columbo",
+            "desc": "The mistress of a conductor becomes a target for murder after threatening to tell all to her lover's wife."
+        },
+        "_links": {
+            "self": {
+                "href": "https://api.tvmaze.com/episodes/42807"
+            },
+            "show": {
+                "href": "https://api.tvmaze.com/shows/466",
+                "name": "Columbo"
+            }
+        }
+    },
+    {
+        "id": 42808,
+        "url": "https://www.tvmaze.com/episodes/42808/columbo-1972-10-15-the-greenhouse-jungle",
+        "name": "The Greenhouse Jungle",
+        "season": 1972,
+        "seasonNumber": 2,
+        "number": 2,
+        "type": "regular",
+        "airdate": "1972-10-15",
+        "airtime": "12:00",
+        "airstamp": "1972-10-15T16:00:00+00:00",
+        "runtime": 90,
+        "rating": {
+            "average": 8.8
+        },
+        "image": {
+            "medium": "https://static.tvmaze.com/uploads/images/medium_landscape/345/864207.jpg",
+            "original": "https://static.tvmaze.com/uploads/images/original_untouched/345/864207.jpg"
+        },
+        "summary": "Columbo arrives at a kidnapping case, which then takes a darker turn. Everything seems related to a trust fund managed by a man with a great love for orchids.",
+        "aiDescription": "An orchid-obsessed collector involves his nephew in a fake kidnapping to break a trust fund, then murders him to keep the money. What starts as a kidnapping case turns into something much darker.",
+        "epg": {
+            "title": "Columbo",
+            "desc": "A botanical collector involves his nephew in a kidnapping to break a trust fund, then murders him to finance his hobby."
+        },
+        "_links": {
+            "self": {
+                "href": "https://api.tvmaze.com/episodes/42808"
+            },
+            "show": {
+                "href": "https://api.tvmaze.com/shows/466",
+                "name": "Columbo"
+            }
+        }
+    },
+    {
+        "id": 42809,
+        "url": "https://www.tvmaze.com/episodes/42809/columbo-1972-11-05-the-most-crucial-game",
+        "name": "The Most Crucial Game",
+        "season": 1972,
+        "seasonNumber": 2,
+        "number": 3,
+        "type": "regular",
+        "airdate": "1972-11-05",
+        "airtime": "12:00",
+        "airstamp": "1972-11-05T17:00:00+00:00",
+        "runtime": 90,
+        "rating": {
+            "average": 9.4
+        },
+        "image": {
+            "medium": "https://static.tvmaze.com/uploads/images/medium_landscape/345/864593.jpg",
+            "original": "https://static.tvmaze.com/uploads/images/original_untouched/345/864593.jpg"
+        },
+        "summary": "The manager of a football team murders its callow owner, making it look as if the young man had had an accident in his swimming pool. Lt. Columbo is on the case.",
+        "aiDescription": "A football-team manager murders the young team owner, stages a swimming-pool accident, and builds an electronic alibi during the game. Columbo is not distracted by the scoreboard.",
+        "epg": {
+            "title": "Columbo",
+            "desc": "A football-team manager (Robert Culp) establishes an electronic alibi for the murder of the team owner (Dean Stockwell) during a game; guests Valerie Harper, Susan Howard, James Gregory, Dean Jagger."
+        },
+        "_links": {
+            "self": {
+                "href": "https://api.tvmaze.com/episodes/42809"
+            },
+            "show": {
+                "href": "https://api.tvmaze.com/shows/466",
+                "name": "Columbo"
+            }
+        }
+    },
+    {
+        "id": 42810,
+        "url": "https://www.tvmaze.com/episodes/42810/columbo-1972-11-26-dagger-of-the-mind",
+        "name": "Dagger of the Mind",
+        "season": 1972,
+        "seasonNumber": 2,
+        "number": 4,
+        "type": "regular",
+        "airdate": "1972-11-26",
+        "airtime": "12:00",
+        "airstamp": "1972-11-26T17:00:00+00:00",
+        "runtime": 120,
+        "rating": {
+            "average": 9.5
+        },
+        "image": {
+            "medium": "https://static.tvmaze.com/uploads/images/medium_landscape/345/864605.jpg",
+            "original": "https://static.tvmaze.com/uploads/images/original_untouched/345/864605.jpg"
+        },
+        "summary": "In London, a respected Shakespearean acting duo cover up the unintended killing of their producer.",
+        "aiDescription": "Columbo travels to London to observe Scotland Yard and walks into a pair of Shakespearean actors covering up the killing of their producer. The performance does not fool him.",
+        "epg": {
+            "title": "Columbo",
+            "desc": "Columbo journeys to London to observe Scotland Yard, but winds up investigating murders committed by two Shakespearean actors."
+        },
+        "_links": {
+            "self": {
+                "href": "https://api.tvmaze.com/episodes/42810"
+            },
+            "show": {
+                "href": "https://api.tvmaze.com/shows/466",
+                "name": "Columbo"
+            }
+        }
+    },
+    {
+        "id": 42811,
+        "url": "https://www.tvmaze.com/episodes/42811/columbo-1973-01-21-requiem-for-a-falling-star",
+        "name": "Requiem for a Falling Star",
+        "season": 1973,
+        "seasonNumber": 2,
+        "number": 5,
+        "type": "regular",
+        "airdate": "1973-01-21",
+        "airtime": "12:00",
+        "airstamp": "1973-01-21T17:00:00+00:00",
+        "runtime": 90,
+        "rating": {
+            "average": 9.3
+        },
+        "image": {
+            "medium": "https://static.tvmaze.com/uploads/images/medium_landscape/345/864871.jpg",
+            "original": "https://static.tvmaze.com/uploads/images/original_untouched/345/864871.jpg"
+        },
+        "summary": "A faded movie actress commits murder. Lt. Columbo, one of her biggest fans, is on the case.",
+        "aiDescription": "A faded Hollywood actress, feuding with a gossip columnist, commits murder. Columbo, one of her biggest fans, still has to take her downtown.",
+        "epg": {
+            "title": "Columbo",
+            "desc": "The ongoing feud between an out-of-favor Hollywood actress and a gossip columnist results in murder. Guest star: Anne Baxter."
+        },
+        "_links": {
+            "self": {
+                "href": "https://api.tvmaze.com/episodes/42811"
+            },
+            "show": {
+                "href": "https://api.tvmaze.com/shows/466",
+                "name": "Columbo"
+            }
+        }
+    },
+    {
+        "id": 42812,
+        "url": "https://www.tvmaze.com/episodes/42812/columbo-1973-02-11-a-stitch-in-crime",
+        "name": "A Stitch in Crime",
+        "season": 1973,
+        "seasonNumber": 2,
+        "number": 6,
+        "type": "regular",
+        "airdate": "1973-02-11",
+        "airtime": "12:00",
+        "airstamp": "1973-02-11T17:00:00+00:00",
+        "runtime": 90,
+        "rating": {
+            "average": 9.2
+        },
+        "image": {
+            "medium": "https://static.tvmaze.com/uploads/images/medium_landscape/346/865614.jpg",
+            "original": "https://static.tvmaze.com/uploads/images/original_untouched/346/865614.jpg"
+        },
+        "summary": "A surgeon has an ingenious plan for murdering his partner in a research project, but a nurse catches onto the scheme.",
+        "aiDescription": "A surgeon plans to murder his research partner by botching heart surgery, then kills the nurse who catches on. Columbo has to prove a crime committed in an operating room.",
+        "epg": {
+            "title": "Columbo",
+            "desc": "A surgeon kills a nurse who suspects him of intentionally botching the heart surgery of his colleague, a cardiac expert."
+        },
+        "_links": {
+            "self": {
+                "href": "https://api.tvmaze.com/episodes/42812"
+            },
+            "show": {
+                "href": "https://api.tvmaze.com/shows/466",
+                "name": "Columbo"
+            }
+        }
+    },
+    {
+        "id": 42813,
+        "url": "https://www.tvmaze.com/episodes/42813/columbo-1973-03-04-the-most-dangerous-match",
+        "name": "The Most Dangerous Match",
+        "season": 1973,
+        "seasonNumber": 2,
+        "number": 7,
+        "type": "regular",
+        "airdate": "1973-03-04",
+        "airtime": "12:00",
+        "airstamp": "1973-03-04T17:00:00+00:00",
+        "runtime": 90,
+        "rating": {
+            "average": 9.4
+        },
+        "image": {
+            "medium": "https://static.tvmaze.com/uploads/images/medium_landscape/346/866007.jpg",
+            "original": "https://static.tvmaze.com/uploads/images/original_untouched/346/866007.jpg"
+        },
+        "summary": "A chess player murders his opponent before a big match. Lt. Columbo must out-maneuver this crafty, but craven, killer.",
+        "aiDescription": "An American chess champion plays a private match with his challenger and kills him because the man is simply better. Columbo has to outmaneuver a killer who thinks several moves ahead.",
+        "epg": {
+            "title": "Columbo",
+            "desc": "An American chess champion plays a private match with his challenger and kills him because the man is a better player."
+        },
+        "_links": {
+            "self": {
+                "href": "https://api.tvmaze.com/episodes/42813"
+            },
+            "show": {
+                "href": "https://api.tvmaze.com/shows/466",
+                "name": "Columbo"
+            }
+        }
+    },
+    {
+        "id": 42814,
+        "url": "https://www.tvmaze.com/episodes/42814/columbo-1973-03-25-double-shock",
+        "name": "Double Shock",
+        "season": 1973,
+        "seasonNumber": 2,
+        "number": 8,
+        "type": "regular",
+        "airdate": "1973-03-25",
+        "airtime": "12:00",
+        "airstamp": "1973-03-25T17:00:00+00:00",
+        "runtime": 90,
+        "rating": {
+            "average": 9
+        },
+        "image": {
+            "medium": "https://static.tvmaze.com/uploads/images/medium_landscape/346/866022.jpg",
+            "original": "https://static.tvmaze.com/uploads/images/original_untouched/346/866022.jpg"
+        },
+        "summary": "A smarmy TV chef and his identical twin brother, a rigidly proper banker, are suspects in the electrocution of their rich uncle.",
+        "aiDescription": "Identical twins, a smarmy TV chef and a proper banker, kill their wealthy uncle just before his marriage to a younger woman. Columbo has to decide which face is lying, or whether both are.",
+        "epg": {
+            "title": "Columbo",
+            "desc": "Twins (Martin Landau in a dual role) kill their wealthy uncle just before his marriage to a younger woman."
+        },
+        "_links": {
+            "self": {
+                "href": "https://api.tvmaze.com/episodes/42814"
+            },
+            "show": {
+                "href": "https://api.tvmaze.com/shows/466",
+                "name": "Columbo"
+            }
+        }
+    },
+    {
+        "id": 42815,
+        "url": "https://www.tvmaze.com/episodes/42815/columbo-1973-09-23-lovely-but-lethal",
+        "name": "Lovely But Lethal",
+        "season": 1973,
+        "seasonNumber": 3,
+        "number": 1,
+        "type": "regular",
+        "airdate": "1973-09-23",
+        "airtime": "12:00",
+        "airstamp": "1973-09-23T16:00:00+00:00",
+        "runtime": 90,
+        "rating": {
+            "average": 9.2
+        },
+        "image": {
+            "medium": "https://static.tvmaze.com/uploads/images/medium_landscape/346/866848.jpg",
+            "original": "https://static.tvmaze.com/uploads/images/original_untouched/346/866848.jpg"
+        },
+        "summary": "The formula for a miracle wrinkle cream leads the founder of a cosmetics company to murder, and Columbo is on the case.",
+        "aiDescription": "The founder of a cosmetics company murders an employee who stole her wrinkle-removing formula. Beauty, it turns out, is only skin deep.",
+        "epg": {
+            "title": "Columbo",
+            "desc": "A cosmetics manufacturer is suspected of murdering an employee (Martin Sheen) who stole a wrinkle-removing formula."
+        },
+        "_links": {
+            "self": {
+                "href": "https://api.tvmaze.com/episodes/42815"
+            },
+            "show": {
+                "href": "https://api.tvmaze.com/shows/466",
+                "name": "Columbo"
+            }
+        }
+    },
+    {
+        "id": 42816,
+        "url": "https://www.tvmaze.com/episodes/42816/columbo-1973-10-07-any-old-port-in-a-storm",
+        "name": "Any Old Port in a Storm",
+        "season": 1973,
+        "seasonNumber": 3,
+        "number": 2,
+        "type": "regular",
+        "airdate": "1973-10-07",
+        "airtime": "12:00",
+        "airstamp": "1973-10-07T16:00:00+00:00",
+        "runtime": 120,
+        "rating": {
+            "average": 9
+        },
+        "image": {
+            "medium": "https://static.tvmaze.com/uploads/images/medium_landscape/347/868979.jpg",
+            "original": "https://static.tvmaze.com/uploads/images/original_untouched/347/868979.jpg"
+        },
+        "summary": "A wine connoisseur kills his half-brother to prevent him from selling the family winery to a merchant company so he can pay off his gambling debts.",
+        "aiDescription": "A wine connoisseur kills his playboy half-brother to stop him selling the family winery to pay gambling debts. Columbo knows a vintage alibi when he tastes one.",
+        "epg": {
+            "title": "Columbo",
+            "desc": "A wine connoisseur kills his playboy brother to prevent his selling the family winery to expiate his latest scandal."
+        },
+        "_links": {
+            "self": {
+                "href": "https://api.tvmaze.com/episodes/42816"
+            },
+            "show": {
+                "href": "https://api.tvmaze.com/shows/466",
+                "name": "Columbo"
+            }
+        }
+    },
+    {
+        "id": 42817,
+        "url": "https://www.tvmaze.com/episodes/42817/columbo-1973-11-04-candidate-for-crime",
+        "name": "Candidate for Crime",
+        "season": 1973,
+        "seasonNumber": 3,
+        "number": 3,
+        "type": "regular",
+        "airdate": "1973-11-04",
+        "airtime": "12:00",
+        "airstamp": "1973-11-04T17:00:00+00:00",
+        "runtime": 120,
+        "rating": {
+            "average": 9
+        },
+        "image": {
+            "medium": "https://static.tvmaze.com/uploads/images/medium_landscape/347/868989.jpg",
+            "original": "https://static.tvmaze.com/uploads/images/original_untouched/347/868989.jpg"
+        },
+        "summary": "Senatorial candidate Nelson Hayward murders his domineering campaign manager, staging it to appear that Hayward himself was the intended victim of a mob hit gone wrong.",
+        "aiDescription": "A senatorial candidate murders his campaign manager and stages it as a mob hit aimed at himself, using fabricated death threats as cover. The campaign trail leads Columbo straight to the candidate.",
+        "epg": {
+            "title": "Columbo",
+            "desc": "A senatorial candidate exploits death threats, fabricated for publicity, to kill his manager."
+        },
+        "_links": {
+            "self": {
+                "href": "https://api.tvmaze.com/episodes/42817"
+            },
+            "show": {
+                "href": "https://api.tvmaze.com/shows/466",
+                "name": "Columbo"
+            }
+        }
+    },
+    {
+        "id": 42818,
+        "url": "https://www.tvmaze.com/episodes/42818/columbo-1973-12-16-double-exposure",
+        "name": "Double Exposure",
+        "season": 1973,
+        "seasonNumber": 3,
+        "number": 4,
+        "type": "regular",
+        "airdate": "1973-12-16",
+        "airtime": "12:00",
+        "airstamp": "1973-12-16T17:00:00+00:00",
+        "runtime": 90,
+        "rating": {
+            "average": 8.8
+        },
+        "image": {
+            "medium": "https://static.tvmaze.com/uploads/images/medium_landscape/347/869960.jpg",
+            "original": "https://static.tvmaze.com/uploads/images/original_untouched/347/869960.jpg"
+        },
+        "summary": "A self-styled 'motivation research specialist' uses subliminal cues to commit a murder. Lt. Columbo is on the case.",
+        "aiDescription": "A motivation-research specialist uses subliminal cues to commit murder, then frames the victim's wife. Columbo is not as easy to program as the rest of the audience.",
+        "epg": {
+            "title": "Columbo",
+            "desc": "A motivational researcher blackmails to further his career, kills a man, then frames the victim's wife."
+        },
+        "_links": {
+            "self": {
+                "href": "https://api.tvmaze.com/episodes/42818"
+            },
+            "show": {
+                "href": "https://api.tvmaze.com/shows/466",
+                "name": "Columbo"
+            }
+        }
+    },
+    {
+        "id": 42819,
+        "url": "https://www.tvmaze.com/episodes/42819/columbo-1974-01-18-publish-or-perish",
+        "name": "Publish or Perish",
+        "season": 1974,
+        "seasonNumber": 3,
+        "number": 5,
+        "type": "regular",
+        "airdate": "1974-01-18",
+        "airtime": "12:00",
+        "airstamp": "1974-01-18T16:00:00+00:00",
+        "runtime": 90,
+        "rating": {
+            "average": 8.8
+        },
+        "image": {
+            "medium": "https://static.tvmaze.com/uploads/images/medium_landscape/348/870813.jpg",
+            "original": "https://static.tvmaze.com/uploads/images/original_untouched/348/870813.jpg"
+        },
+        "summary": "A publisher hires a bomb enthusiast to murder a bestselling author of sex novels. Lt. Columbo is on the case.",
+        "aiDescription": "An enraged publisher hires a bomb enthusiast to kill a bestselling author who is about to sign with a competitor. Columbo reads between the lines.",
+        "epg": {
+            "title": "Columbo",
+            "desc": "An enraged publisher hires a gunman to kill an author who intends to sign a contract with a competitor."
+        },
+        "_links": {
+            "self": {
+                "href": "https://api.tvmaze.com/episodes/42819"
+            },
+            "show": {
+                "href": "https://api.tvmaze.com/shows/466",
+                "name": "Columbo"
+            }
+        }
+    },
+    {
+        "id": 42820,
+        "url": "https://www.tvmaze.com/episodes/42820/columbo-1974-02-18-mind-over-mayhem",
+        "name": "Mind Over Mayhem",
+        "season": 1974,
+        "seasonNumber": 3,
+        "number": 6,
+        "type": "regular",
+        "airdate": "1974-02-18",
+        "airtime": "12:00",
+        "airstamp": "1974-02-18T16:00:00+00:00",
+        "runtime": 90,
+        "rating": {
+            "average": 9.3
+        },
+        "image": {
+            "medium": "https://static.tvmaze.com/uploads/images/medium_landscape/348/870830.jpg",
+            "original": "https://static.tvmaze.com/uploads/images/original_untouched/348/870830.jpg"
+        },
+        "summary": "The director of a government institute that employs various scientific geniuses commits a clever murder. But another kind of genius is on the case: Lt. Columbo.",
+        "aiDescription": "The director of a government think tank murders a professor who threatened to disgrace his scientist son. A young prodigy and his robot help Columbo prove that another kind of genius is on the case.",
+        "epg": {
+            "title": "Columbo",
+            "desc": "A prodigy and his robot help investigate the murder of a professor who threatened to disgrace a colleague's scientist son."
+        },
+        "_links": {
+            "self": {
+                "href": "https://api.tvmaze.com/episodes/42820"
+            },
+            "show": {
+                "href": "https://api.tvmaze.com/shows/466",
+                "name": "Columbo"
+            }
+        }
+    },
+    {
+        "id": 42821,
+        "url": "https://www.tvmaze.com/episodes/42821/columbo-1974-03-03-swan-song",
+        "name": "Swan Song",
+        "season": 1974,
+        "seasonNumber": 3,
+        "number": 7,
+        "type": "regular",
+        "airdate": "1974-03-03",
+        "airtime": "12:00",
+        "airstamp": "1974-03-03T16:00:00+00:00",
+        "runtime": 120,
+        "rating": {
+            "average": 9.3
+        },
+        "image": {
+            "medium": "https://static.tvmaze.com/uploads/images/medium_landscape/348/870841.jpg",
+            "original": "https://static.tvmaze.com/uploads/images/original_untouched/348/870841.jpg"
+        },
+        "summary": "A gospel singer wants to be rid of his zealous wife. But a murder made to look like an airplane accident does not fool the wily Lt. Columbo.",
+        "aiDescription": "A gospel singer kills his evangelist wife in what is meant to look like an airplane accident after she denies him money and threatens blackmail. The hymn does not drown out Columbo.",
+        "epg": {
+            "title": "Columbo",
+            "desc": "A gospel singer kills his evangelist wife when she denies him more money and threatens blackmail."
+        },
+        "_links": {
+            "self": {
+                "href": "https://api.tvmaze.com/episodes/42821"
+            },
+            "show": {
+                "href": "https://api.tvmaze.com/shows/466",
+                "name": "Columbo"
+            }
+        }
+    },
+    {
+        "id": 42822,
+        "url": "https://www.tvmaze.com/episodes/42822/columbo-1974-05-05-a-friend-in-deed",
+        "name": "A Friend in Deed",
+        "season": 1974,
+        "seasonNumber": 3,
+        "number": 8,
+        "type": "regular",
+        "airdate": "1974-05-05",
+        "airtime": "12:00",
+        "airstamp": "1974-05-05T16:00:00+00:00",
+        "runtime": 120,
+        "rating": {
+            "average": 9.2
+        },
+        "image": {
+            "medium": "https://static.tvmaze.com/uploads/images/medium_landscape/348/871294.jpg",
+            "original": "https://static.tvmaze.com/uploads/images/original_untouched/348/871294.jpg"
+        },
+        "summary": "A police commissioner provides a false alibi for a wife killer, but then expects an alibi in return.",
+        "aiDescription": "A man murders his wife and has a police commissioner friend cover it with a burglary, only to be blackmailed into returning the favor. Columbo finds two killers hiding behind one badge.",
+        "epg": {
+            "title": "Columbo",
+            "desc": "A man murders his wife and has a friend cover up the act with a burglary, only to have the friend blackmail him into doing the same favor in return."
+        },
+        "_links": {
+            "self": {
+                "href": "https://api.tvmaze.com/episodes/42822"
+            },
+            "show": {
+                "href": "https://api.tvmaze.com/shows/466",
+                "name": "Columbo"
+            }
+        }
+    },
+    {
+        "id": 42823,
+        "url": "https://www.tvmaze.com/episodes/42823/columbo-1974-09-15-an-exercise-in-fatality",
+        "name": "An Exercise in Fatality",
+        "season": 1974,
+        "seasonNumber": 4,
+        "number": 1,
+        "type": "regular",
+        "airdate": "1974-09-15",
+        "airtime": "12:00",
+        "airstamp": "1974-09-15T16:00:00+00:00",
+        "runtime": 120,
+        "rating": {
+            "average": 9.3
+        },
+        "image": {
+            "medium": "https://static.tvmaze.com/uploads/images/medium_landscape/513/1282999.jpg",
+            "original": "https://static.tvmaze.com/uploads/images/original_untouched/513/1282999.jpg"
+        },
+        "summary": "A health club owner murders one of his franchisees after the man discovers he is being cheated, then stages the death as a weightlifting accident.",
+        "aiDescription": "A fitness-empire owner murders a franchisee who discovered he was being cheated, then stages the death as a weightlifting accident. Columbo keeps a close watch on the physical-fitness fanatic.",
+        "epg": {
+            "title": "Columbo",
+            "desc": "Lt. Columbo keeps a close watch on a physical-fitness fanatic suspected of murdering his business partner."
+        },
+        "_links": {
+            "self": {
+                "href": "https://api.tvmaze.com/episodes/42823"
+            },
+            "show": {
+                "href": "https://api.tvmaze.com/shows/466",
+                "name": "Columbo"
+            }
+        }
+    },
+    {
+        "id": 42824,
+        "url": "https://www.tvmaze.com/episodes/42824/columbo-1974-10-15-negative-reaction",
+        "name": "Negative Reaction",
+        "season": 1974,
+        "seasonNumber": 4,
+        "number": 2,
+        "type": "regular",
+        "airdate": "1974-10-15",
+        "airtime": "12:00",
+        "airstamp": "1974-10-15T16:00:00+00:00",
+        "runtime": 120,
+        "rating": {
+            "average": 9.2
+        },
+        "image": {
+            "medium": "https://static.tvmaze.com/uploads/images/medium_landscape/513/1282998.jpg",
+            "original": "https://static.tvmaze.com/uploads/images/original_untouched/513/1282998.jpg"
+        },
+        "summary": "A photographer murders his wife and blames her death on a bungled kidnapping. But Lt. Columbo has an even sharper eye than the Pulitzer Prize winner.",
+        "aiDescription": "A Pulitzer-winning photographer murders his wife and blames a bungled kidnapping. Columbo has an even sharper eye than the camera.",
+        "epg": {
+            "title": "Columbo",
+            "desc": "A prominent photographer hatches a scheme to cover up his wife's murder with a phony kidnapping plot."
+        },
+        "_links": {
+            "self": {
+                "href": "https://api.tvmaze.com/episodes/42824"
+            },
+            "show": {
+                "href": "https://api.tvmaze.com/shows/466",
+                "name": "Columbo"
+            }
+        }
+    },
+    {
+        "id": 42825,
+        "url": "https://www.tvmaze.com/episodes/42825/columbo-1974-10-27-by-dawns-early-light",
+        "name": "By Dawn's Early Light",
+        "season": 1974,
+        "seasonNumber": 4,
+        "number": 3,
+        "type": "regular",
+        "airdate": "1974-10-27",
+        "airtime": "12:00",
+        "airstamp": "1974-10-27T17:00:00+00:00",
+        "runtime": 120,
+        "rating": {
+            "average": 9.2
+        },
+        "image": {
+            "medium": "https://static.tvmaze.com/uploads/images/medium_landscape/513/1282984.jpg",
+            "original": "https://static.tvmaze.com/uploads/images/original_untouched/513/1282984.jpg"
+        },
+        "summary": "The commandant of a military academy murders the chairman of the board, who wants to oust him. Lt. Columbo takes up residence in the barracks to expose the killer.",
+        "aiDescription": "A military-academy commandant murders the chairman of the board to protect his career and stop the school from going coed. Columbo moves into the barracks to expose him.",
+        "epg": {
+            "title": "Columbo",
+            "desc": "A military-academy commandant murders to protect his career and prevent his school's conversion to a coed junior college."
+        },
+        "_links": {
+            "self": {
+                "href": "https://api.tvmaze.com/episodes/42825"
+            },
+            "show": {
+                "href": "https://api.tvmaze.com/shows/466",
+                "name": "Columbo"
+            }
+        }
+    },
+    {
+        "id": 42826,
+        "url": "https://www.tvmaze.com/episodes/42826/columbo-1975-02-09-troubled-waters",
+        "name": "Troubled Waters",
+        "season": 1975,
+        "seasonNumber": 4,
+        "number": 4,
+        "type": "regular",
+        "airdate": "1975-02-09",
+        "airtime": "12:00",
+        "airstamp": "1975-02-09T17:00:00+00:00",
+        "runtime": 120,
+        "rating": {
+            "average": 8.7
+        },
+        "image": {
+            "medium": "https://static.tvmaze.com/uploads/images/medium_landscape/513/1282985.jpg",
+            "original": "https://static.tvmaze.com/uploads/images/original_untouched/513/1282985.jpg"
+        },
+        "summary": "Lt. Columbo takes a trip to Acapulco, but finds himself on a new case when a used car dealer commits murder on the cruise ship.",
+        "aiDescription": "Columbo's cruise toward Mexico is disrupted when an automobile executive kills his blackmailing lover, the ship's singer, and frames a musician. There is no getting off at the next port.",
+        "epg": {
+            "title": "Columbo",
+            "desc": "Columbo's Mexico cruise is disrupted when an automobile executive kills his blackmailing lover, the ship's singer, then frames a musician."
+        },
+        "_links": {
+            "self": {
+                "href": "https://api.tvmaze.com/episodes/42826"
+            },
+            "show": {
+                "href": "https://api.tvmaze.com/shows/466",
+                "name": "Columbo"
+            }
+        }
+    },
+    {
+        "id": 42827,
+        "url": "https://www.tvmaze.com/episodes/42827/columbo-1975-03-02-playback",
+        "name": "Playback",
+        "season": 1975,
+        "seasonNumber": 4,
+        "number": 5,
+        "type": "regular",
+        "airdate": "1975-03-02",
+        "airtime": "12:00",
+        "airstamp": "1975-03-02T16:00:00+00:00",
+        "runtime": 90,
+        "rating": {
+            "average": 9.2
+        },
+        "image": {
+            "medium": "https://static.tvmaze.com/uploads/images/medium_landscape/513/1282986.jpg",
+            "original": "https://static.tvmaze.com/uploads/images/original_untouched/513/1282986.jpg"
+        },
+        "summary": "A gadget-happy inventor murders his mother-in-law; Lt. Columbo is on the case.",
+        "aiDescription": "An electronics magnate murders his mother-in-law and uses his own video security system as an alibi. Columbo watches the tape more carefully than the killer expected.",
+        "epg": {
+            "title": "Columbo",
+            "desc": "After killing his mother-in-law, an electronics magnate's alibi is a video security system."
+        },
+        "_links": {
+            "self": {
+                "href": "https://api.tvmaze.com/episodes/42827"
+            },
+            "show": {
+                "href": "https://api.tvmaze.com/shows/466",
+                "name": "Columbo"
+            }
+        }
+    },
+    {
+        "id": 42828,
+        "url": "https://www.tvmaze.com/episodes/42828/columbo-1975-04-27-a-deadly-state-of-mind",
+        "name": "A Deadly State of Mind",
+        "season": 1975,
+        "seasonNumber": 4,
+        "number": 6,
+        "type": "regular",
+        "airdate": "1975-04-27",
+        "airtime": "12:00",
+        "airstamp": "1975-04-27T16:00:00+00:00",
+        "runtime": 90,
+        "rating": {
+            "average": 9.2
+        },
+        "image": {
+            "medium": "https://static.tvmaze.com/uploads/images/medium_landscape/513/1282997.jpg",
+            "original": "https://static.tvmaze.com/uploads/images/original_untouched/513/1282997.jpg"
+        },
+        "summary": "A psychiatrist, who specializes in hypnosis, murders the husband of his mistress and convinces her to lie to the police; it's up to Lt. Columbo to discover the truth.",
+        "aiDescription": "A hypnotist psychiatrist romances a wealthy patient, kills her husband, and convinces her to lie to the police. Columbo is not so easily put under.",
+        "epg": {
+            "title": "Columbo",
+            "desc": "A psychiatrist (George Hamilton) romances a wealthy patient (Lesley Ann Warren) then uses her in his alibi after killing her husband (Stephen Elliott)."
+        },
+        "_links": {
+            "self": {
+                "href": "https://api.tvmaze.com/episodes/42828"
+            },
+            "show": {
+                "href": "https://api.tvmaze.com/shows/466",
+                "name": "Columbo"
+            }
+        }
+    },
+    {
+        "id": 42829,
+        "url": "https://www.tvmaze.com/episodes/42829/columbo-1975-09-14-forgotten-lady",
+        "name": "Forgotten Lady",
+        "season": 1975,
+        "seasonNumber": 5,
+        "number": 1,
+        "type": "regular",
+        "airdate": "1975-09-14",
+        "airtime": "12:00",
+        "airstamp": "1975-09-14T16:00:00+00:00",
+        "runtime": 120,
+        "rating": {
+            "average": 9.2
+        },
+        "image": {
+            "medium": "https://static.tvmaze.com/uploads/images/medium_landscape/349/873551.jpg",
+            "original": "https://static.tvmaze.com/uploads/images/original_untouched/349/873551.jpg"
+        },
+        "summary": "A faded dance star of film and stage murders her husband and makes it look like a suicide; Lt. Columbo doubts her seemingly perfect alibi.",
+        "aiDescription": "A retired actress and dancer stages her wealthy husband's suicide after he refuses to finance her Broadway comeback. Columbo doubts an alibi that is a little too theatrical.",
+        "epg": {
+            "title": "Columbo",
+            "desc": "A retired actress/dancer stages her wealthy husband's suicide after he refuses to finance her Broadway comeback."
+        },
+        "_links": {
+            "self": {
+                "href": "https://api.tvmaze.com/episodes/42829"
+            },
+            "show": {
+                "href": "https://api.tvmaze.com/shows/466",
+                "name": "Columbo"
+            }
+        }
+    },
+    {
+        "id": 42830,
+        "url": "https://www.tvmaze.com/episodes/42830/columbo-1975-10-12-a-case-of-immunity",
+        "name": "A Case of Immunity",
+        "season": 1975,
+        "seasonNumber": 5,
+        "number": 2,
+        "type": "regular",
+        "airdate": "1975-10-12",
+        "airtime": "12:00",
+        "airstamp": "1975-10-12T16:00:00+00:00",
+        "runtime": 90,
+        "rating": {
+            "average": 9.3
+        },
+        "image": {
+            "medium": "https://static.tvmaze.com/uploads/images/medium_landscape/349/873565.jpg",
+            "original": "https://static.tvmaze.com/uploads/images/original_untouched/349/873565.jpg"
+        },
+        "summary": "The first secretary to the Suarian king may have immunity from the consequences of committing murder, but Lt. Columbo is wilier than any foreign diplomat.",
+        "aiDescription": "A foreign dignitary murders his rival, disguises it as a robbery by college protesters, and hides behind diplomatic immunity. Columbo is wilier than the embassy.",
+        "epg": {
+            "title": "Columbo",
+            "desc": "A foreign dignitary murders his rival then disguises the crime as part of a robbery blamed on college protesters."
+        },
+        "_links": {
+            "self": {
+                "href": "https://api.tvmaze.com/episodes/42830"
+            },
+            "show": {
+                "href": "https://api.tvmaze.com/shows/466",
+                "name": "Columbo"
+            }
+        }
+    },
+    {
+        "id": 42831,
+        "url": "https://www.tvmaze.com/episodes/42831/columbo-1975-11-02-identity-crisis",
+        "name": "Identity Crisis",
+        "season": 1975,
+        "seasonNumber": 5,
+        "number": 3,
+        "type": "regular",
+        "airdate": "1975-11-02",
+        "airtime": "12:00",
+        "airstamp": "1975-11-02T17:00:00+00:00",
+        "runtime": 120,
+        "rating": {
+            "average": 9.2
+        },
+        "image": {
+            "medium": "https://static.tvmaze.com/uploads/images/medium_landscape/349/873577.jpg",
+            "original": "https://static.tvmaze.com/uploads/images/original_untouched/349/873577.jpg"
+        },
+        "summary": "A top CIA operative commits murder the way only a brilliant spy can, never guessing he'll have to contend with a man like Lt. Columbo.",
+        "aiDescription": "An advertising consultant leading a double life as a CIA spy commits murder the way only a trained operative can. He never counted on Columbo.",
+        "epg": {
+            "title": "Columbo",
+            "desc": "A cunning advertising consultant leading a double life as a spy tries to cover up the details of a homicide."
+        },
+        "_links": {
+            "self": {
+                "href": "https://api.tvmaze.com/episodes/42831"
+            },
+            "show": {
+                "href": "https://api.tvmaze.com/shows/466",
+                "name": "Columbo"
+            }
+        }
+    },
+    {
+        "id": 42832,
+        "url": "https://www.tvmaze.com/episodes/42832/columbo-1976-02-01-a-matter-of-honor",
+        "name": "A Matter of Honor",
+        "season": 1976,
+        "seasonNumber": 5,
+        "number": 4,
+        "type": "regular",
+        "airdate": "1976-02-01",
+        "airtime": "12:00",
+        "airstamp": "1976-02-01T17:00:00+00:00",
+        "runtime": 90,
+        "rating": {
+            "average": 8.8
+        },
+        "image": {
+            "medium": "https://static.tvmaze.com/uploads/images/medium_landscape/349/873594.jpg",
+            "original": "https://static.tvmaze.com/uploads/images/original_untouched/349/873594.jpg"
+        },
+        "summary": "When a famous bullfighter's trusted bookkeeper turns up dead in a bullring, Lt. Columbo suspects murder, with a bull as the murder weapon.",
+        "aiDescription": "A retired bullfighter, famous for saving a young man from a bull, arranges the death of the boy's father in the ring to protect his own reputation. Columbo suspects the bull was only the weapon.",
+        "epg": {
+            "title": "Columbo",
+            "desc": "A retired bullfighter credited with saving a young man from a bull arranges the death of the boy's father to protect his own reputation."
+        },
+        "_links": {
+            "self": {
+                "href": "https://api.tvmaze.com/episodes/42832"
+            },
+            "show": {
+                "href": "https://api.tvmaze.com/shows/466",
+                "name": "Columbo"
+            }
+        }
+    },
+    {
+        "id": 42833,
+        "url": "https://www.tvmaze.com/episodes/42833/columbo-1976-02-29-now-you-see-him",
+        "name": "Now You See Him",
+        "season": 1976,
+        "seasonNumber": 5,
+        "number": 5,
+        "type": "regular",
+        "airdate": "1976-02-29",
+        "airtime": "12:00",
+        "airstamp": "1976-02-29T17:00:00+00:00",
+        "runtime": 90,
+        "rating": {
+            "average": 9.3
+        },
+        "image": {
+            "medium": "https://static.tvmaze.com/uploads/images/medium_landscape/349/874192.jpg",
+            "original": "https://static.tvmaze.com/uploads/images/original_untouched/349/874192.jpg"
+        },
+        "summary": "A stage illusionist kills his employer and makes it look like a contract killing; it's up to Lt. Columbo to trick the master trickster.",
+        "aiDescription": "A stage magician kills a blackmailing associate and claims an airtight alibi: he was sealed in a tank of water at the time. Columbo has to trick the master trickster.",
+        "epg": {
+            "title": "Columbo",
+            "desc": "A magician claims an airtight alibi -- being sealed in a tank of water -- in the murder of a blackmailing associate."
+        },
+        "_links": {
+            "self": {
+                "href": "https://api.tvmaze.com/episodes/42833"
+            },
+            "show": {
+                "href": "https://api.tvmaze.com/shows/466",
+                "name": "Columbo"
+            }
+        }
+    },
+    {
+        "id": 42834,
+        "url": "https://www.tvmaze.com/episodes/42834/columbo-1976-03-02-last-salute-to-the-commodore",
+        "name": "Last Salute to the Commodore",
+        "season": 1976,
+        "seasonNumber": 5,
+        "number": 6,
+        "type": "regular",
+        "airdate": "1976-03-02",
+        "airtime": "12:00",
+        "airstamp": "1976-03-02T17:00:00+00:00",
+        "runtime": 120,
+        "rating": {
+            "average": 8.3
+        },
+        "image": {
+            "medium": "https://static.tvmaze.com/uploads/images/medium_landscape/350/875007.jpg",
+            "original": "https://static.tvmaze.com/uploads/images/original_untouched/350/875007.jpg"
+        },
+        "summary": "Charlie Clay runs the ship building business of his father-in-law, Commodore Swanson, who turns up murdered; Lt. Columbo is on the case.",
+        "aiDescription": "Charlie Clay runs his father-in-law's shipbuilding business until Commodore Swanson turns up drowned, and then the prime suspect turns up dead as well. Columbo stays on the yacht until the whole crew's story sinks.",
+        "epg": {
+            "title": "Columbo",
+            "desc": "Lt. Columbo's prime suspect in the case of a drowned yacht magnate also turns up dead."
+        },
+        "_links": {
+            "self": {
+                "href": "https://api.tvmaze.com/episodes/42834"
+            },
+            "show": {
+                "href": "https://api.tvmaze.com/shows/466",
+                "name": "Columbo"
+            }
+        }
+    },
+    {
+        "id": 42835,
+        "url": "https://www.tvmaze.com/episodes/42835/columbo-1976-10-10-fade-in-to-murder",
+        "name": "Fade in to Murder",
+        "season": 1976,
+        "seasonNumber": 6,
+        "number": 1,
+        "type": "regular",
+        "airdate": "1976-10-10",
+        "airtime": "12:00",
+        "airstamp": "1976-10-10T16:00:00+00:00",
+        "runtime": 90,
+        "rating": {
+            "average": 9.3
+        },
+        "image": {
+            "medium": "https://static.tvmaze.com/uploads/images/medium_landscape/350/875035.jpg",
+            "original": "https://static.tvmaze.com/uploads/images/original_untouched/350/875035.jpg"
+        },
+        "summary": "An egotistical but successful star of a TV detective show murders his blackmailing producer and makes it look like a robbery.",
+        "aiDescription": "The star of a TV detective show murders his producer, a former lover who was blackmailing him, and makes it look like a robbery. Matching wits with a man who plays a cop all week is Columbo's kind of case.",
+        "epg": {
+            "title": "Columbo",
+            "desc": "An egotistic TV detective matches wits with Columbo after murdering his producer, a former lover and current blackmailer."
+        },
+        "_links": {
+            "self": {
+                "href": "https://api.tvmaze.com/episodes/42835"
+            },
+            "show": {
+                "href": "https://api.tvmaze.com/shows/466",
+                "name": "Columbo"
+            }
+        }
+    },
+    {
+        "id": 42836,
+        "url": "https://www.tvmaze.com/episodes/42836/columbo-1976-11-28-old-fashioned-murder",
+        "name": "Old Fashioned Murder",
+        "season": 1976,
+        "seasonNumber": 6,
+        "number": 2,
+        "type": "regular",
+        "airdate": "1976-11-28",
+        "airtime": "12:00",
+        "airstamp": "1976-11-28T17:00:00+00:00",
+        "runtime": 90,
+        "rating": {
+            "average": 9.2
+        },
+        "image": {
+            "medium": "https://static.tvmaze.com/uploads/images/medium_landscape/350/875510.jpg",
+            "original": "https://static.tvmaze.com/uploads/images/original_untouched/350/875510.jpg"
+        },
+        "summary": "The spinster head of a family-run museum murders her brother when he threatens to dissolve the financially strapped institution.",
+        "aiDescription": "The spinster curator of a strapped family museum stages a robbery for the insurance, then murders her brother when he threatens to close the place. Columbo is not impressed by old money or old lies.",
+        "epg": {
+            "title": "Columbo",
+            "desc": "The curator (Joyce Van Patten) of a strapped family-owned museum stages a robbery, for insurance, then murders to hide her crime; guests Celeste Holm, Tim O'Connor."
+        },
+        "_links": {
+            "self": {
+                "href": "https://api.tvmaze.com/episodes/42836"
+            },
+            "show": {
+                "href": "https://api.tvmaze.com/shows/466",
+                "name": "Columbo"
+            }
+        }
+    },
+    {
+        "id": 42837,
+        "url": "https://www.tvmaze.com/episodes/42837/columbo-1977-05-22-the-bye-bye-sky-high-iq-murder-case",
+        "name": "The Bye-bye Sky High I.Q. Murder Case",
+        "season": 1977,
+        "seasonNumber": 6,
+        "number": 3,
+        "type": "regular",
+        "airdate": "1977-05-22",
+        "airtime": "12:00",
+        "airstamp": "1977-05-22T16:00:00+00:00",
+        "runtime": 90,
+        "rating": {
+            "average": 9
+        },
+        "image": {
+            "medium": "https://static.tvmaze.com/uploads/images/medium_landscape/350/876181.jpg",
+            "original": "https://static.tvmaze.com/uploads/images/original_untouched/350/876181.jpg"
+        },
+        "summary": "Sigma Society member Oliver Brandt murders his business partner when he threatens to expose him as an embezzler and constructs a seemingly foolproof alibi.",
+        "aiDescription": "A Sigma Society accountant, embezzling to support his wife's lifestyle, murders the partner who discovered the theft and builds a foolproof alibi. Columbo only needs one hole in a perfect plan.",
+        "epg": {
+            "title": "Columbo",
+            "desc": "An accountant, embezzling to support his wife's lifestyle, murders his partner after the man discovers his crimes."
+        },
+        "_links": {
+            "self": {
+                "href": "https://api.tvmaze.com/episodes/42837"
+            },
+            "show": {
+                "href": "https://api.tvmaze.com/shows/466",
+                "name": "Columbo"
+            }
+        }
+    },
+    {
+        "id": 42838,
+        "url": "https://www.tvmaze.com/episodes/42838/columbo-1977-11-21-try-and-catch-me",
+        "name": "Try and Catch Me",
+        "season": 1977,
+        "seasonNumber": 7,
+        "number": 1,
+        "type": "regular",
+        "airdate": "1977-11-21",
+        "airtime": "12:00",
+        "airstamp": "1977-11-21T17:00:00+00:00",
+        "runtime": 90,
+        "rating": {
+            "average": 9
+        },
+        "image": {
+            "medium": "https://static.tvmaze.com/uploads/images/medium_landscape/350/876196.jpg",
+            "original": "https://static.tvmaze.com/uploads/images/original_untouched/350/876196.jpg"
+        },
+        "summary": "A mystery writer suspects her niece's husband of murdering her, and she exacts revenge by asphyxiating him in her house safe.",
+        "aiDescription": "A mystery writer blames her niece's husband for the niece's death and asphyxiates him in her house safe, using one of her own plots as the blueprint. Columbo has read this story before.",
+        "epg": {
+            "title": "Columbo",
+            "desc": "A mystery writer uses her plot as a guide to murder her nephew, whom she blames for her niece's death."
+        },
+        "_links": {
+            "self": {
+                "href": "https://api.tvmaze.com/episodes/42838"
+            },
+            "show": {
+                "href": "https://api.tvmaze.com/shows/466",
+                "name": "Columbo"
+            }
+        }
+    },
+    {
+        "id": 42839,
+        "url": "https://www.tvmaze.com/episodes/42839/columbo-1978-01-30-murder-under-glass",
+        "name": "Murder Under Glass",
+        "season": 1978,
+        "seasonNumber": 7,
+        "number": 2,
+        "type": "regular",
+        "airdate": "1978-01-30",
+        "airtime": "12:00",
+        "airstamp": "1978-01-30T17:00:00+00:00",
+        "runtime": 90,
+        "rating": {
+            "average": 9.3
+        },
+        "image": {
+            "medium": "https://static.tvmaze.com/uploads/images/medium_landscape/350/876734.jpg",
+            "original": "https://static.tvmaze.com/uploads/images/original_untouched/350/876734.jpg"
+        },
+        "summary": "Food critic Paul Gerard, who has been extorting money from restaurant owners in exchange for good reviews, murders one when threatened with exposure.",
+        "aiDescription": "Food critic Paul Gerard has been extorting restaurant owners for good reviews, then murders a gourmet restaurateur who threatens to expose him. Columbo samples the menu and the motive.",
+        "epg": {
+            "title": "Columbo",
+            "desc": "Columbo investigates the murder of a gourmet restaurant owner who had been the victim of an extortionist."
+        },
+        "_links": {
+            "self": {
+                "href": "https://api.tvmaze.com/episodes/42839"
+            },
+            "show": {
+                "href": "https://api.tvmaze.com/shows/466",
+                "name": "Columbo"
+            }
+        }
+    },
+    {
+        "id": 42840,
+        "url": "https://www.tvmaze.com/episodes/42840/columbo-1978-02-25-make-me-a-perfect-murder",
+        "name": "Make Me a Perfect Murder",
+        "season": 1978,
+        "seasonNumber": 7,
+        "number": 3,
+        "type": "regular",
+        "airdate": "1978-02-25",
+        "airtime": "12:00",
+        "airstamp": "1978-02-25T17:00:00+00:00",
+        "runtime": 120,
+        "rating": {
+            "average": 9.3
+        },
+        "image": {
+            "medium": "https://static.tvmaze.com/uploads/images/medium_landscape/350/877161.jpg",
+            "original": "https://static.tvmaze.com/uploads/images/original_untouched/350/877161.jpg"
+        },
+        "summary": "Columbo suspects that a network executive may have killed her lover-boss for not promoting her.",
+        "aiDescription": "A TV-network executive murders her boss and lover when he fails to promote her. Columbo suspects the woman who knew the schedule better than anyone.",
+        "epg": {
+            "title": "Columbo",
+            "desc": "A TV-network executive murders her boss and lover when he fails to promote her."
+        },
+        "_links": {
+            "self": {
+                "href": "https://api.tvmaze.com/episodes/42840"
+            },
+            "show": {
+                "href": "https://api.tvmaze.com/shows/466",
+                "name": "Columbo"
+            }
+        }
+    },
+    {
+        "id": 42841,
+        "url": "https://www.tvmaze.com/episodes/42841/columbo-1978-04-15-how-to-dial-a-murder",
+        "name": "How to Dial a Murder",
+        "season": 1978,
+        "seasonNumber": 7,
+        "number": 4,
+        "type": "regular",
+        "airdate": "1978-04-15",
+        "airtime": "12:00",
+        "airstamp": "1978-04-15T17:00:00+00:00",
+        "runtime": 90,
+        "rating": {
+            "average": 8.5
+        },
+        "image": {
+            "medium": "https://static.tvmaze.com/uploads/images/medium_landscape/350/877186.jpg",
+            "original": "https://static.tvmaze.com/uploads/images/original_untouched/350/877186.jpg"
+        },
+        "summary": "A behavioral psychologist whose wife died under suspicious circumstances trains his dogs to kill on command using a telephone.",
+        "aiDescription": "A psychologist and mind-control expert, whose wife died under suspicious circumstances, trains his dogs to kill on command using a telephone. Columbo is not afraid of a little ring.",
+        "epg": {
+            "title": "Columbo",
+            "desc": "Columbo suspects a psychologist (Nicol Williamson), a noted expert in mind control, is guilty of murder."
+        },
+        "_links": {
+            "self": {
+                "href": "https://api.tvmaze.com/episodes/42841"
+            },
+            "show": {
+                "href": "https://api.tvmaze.com/shows/466",
+                "name": "Columbo"
+            }
+        }
+    },
+    {
+        "id": 42842,
+        "url": "https://www.tvmaze.com/episodes/42842/columbo-1978-05-13-the-conspirators",
+        "name": "The Conspirators",
+        "season": 1978,
+        "seasonNumber": 7,
+        "number": 5,
+        "type": "regular",
+        "airdate": "1978-05-13",
+        "airtime": "12:00",
+        "airstamp": "1978-05-13T16:00:00+00:00",
+        "runtime": 120,
+        "rating": {
+            "average": 8.8
+        },
+        "image": {
+            "medium": "https://static.tvmaze.com/uploads/images/medium_landscape/351/879163.jpg",
+            "original": "https://static.tvmaze.com/uploads/images/original_untouched/351/879163.jpg"
+        },
+        "summary": "An Irish poet, who fronts a peace organization while secretly running guns, kills an arms dealer who tries to swindle him.",
+        "aiDescription": "An Irish poet who fronts a peace organization while secretly running guns kills an arms dealer who tries to swindle him. Columbo hears more than verse in the alibi.",
+        "epg": {
+            "title": "Columbo",
+            "desc": "An Irish poet, who fronts a peace organization while secretly running guns, kills an arms dealer who tries to swindle him."
+        },
+        "_links": {
+            "self": {
+                "href": "https://api.tvmaze.com/episodes/42842"
+            },
+            "show": {
+                "href": "https://api.tvmaze.com/shows/466",
+                "name": "Columbo"
+            }
+        }
+    },
+    {
+        "id": 42843,
+        "url": "https://www.tvmaze.com/episodes/42843/columbo-1989-02-06-columbo-goes-to-the-guillotine",
+        "name": "Columbo Goes to the Guillotine",
+        "season": 1989,
+        "seasonNumber": 8,
+        "number": 1,
+        "type": "regular",
+        "airdate": "1989-02-06",
+        "airtime": "12:00",
+        "airstamp": "1989-02-06T17:00:00+00:00",
+        "runtime": 120,
+        "rating": {
+            "average": 9
+        },
+        "image": {
+            "medium": "https://static.tvmaze.com/uploads/images/medium_landscape/351/879322.jpg",
+            "original": "https://static.tvmaze.com/uploads/images/original_untouched/351/879322.jpg"
+        },
+        "summary": "An egocentric psychic murders his old mentor, a magician charged to expose him as fraud, by beheading him while he's rehearsing his guillotine trick.",
+        "aiDescription": "An egocentric psychic murders his old mentor, a magician hired to expose him as a fraud, by beheading him during a guillotine rehearsal. Columbo does not believe in mind reading, but he does believe in evidence.",
+        "epg": {
+            "title": "Columbo",
+            "desc": "An egocentric psychic murders his old mentor, a magician charged to expose him as fraud, by beheading him while he's rehearsing his guillotine trick."
+        },
+        "_links": {
+            "self": {
+                "href": "https://api.tvmaze.com/episodes/42843"
+            },
+            "show": {
+                "href": "https://api.tvmaze.com/shows/466",
+                "name": "Columbo"
+            }
+        }
+    },
+    {
+        "id": 42844,
+        "url": "https://www.tvmaze.com/episodes/42844/columbo-1989-02-27-murder-smoke-and-shadows",
+        "name": "Murder, Smoke and Shadows",
+        "season": 1989,
+        "seasonNumber": 8,
+        "number": 2,
+        "type": "regular",
+        "airdate": "1989-02-27",
+        "airtime": "12:00",
+        "airstamp": "1989-02-27T17:00:00+00:00",
+        "runtime": 120,
+        "rating": {
+            "average": 9
+        },
+        "image": {
+            "medium": "https://static.tvmaze.com/uploads/images/medium_landscape/351/879344.jpg",
+            "original": "https://static.tvmaze.com/uploads/images/original_untouched/351/879344.jpg"
+        },
+        "summary": "A brother's search for the cause of his deceased sister's death leads to murder. During the investigation, Columbo questions a film director.",
+        "aiDescription": "A Hollywood director tries to fool Columbo when a studio becomes a murder scene, while a young man searching for the truth about his sister's death keeps getting in the way. The dailies do not match the director's story.",
+        "epg": {
+            "title": "Columbo",
+            "desc": "A Hollywood director tries to fool Columbo when a studio becomes a murder scene."
+        },
+        "_links": {
+            "self": {
+                "href": "https://api.tvmaze.com/episodes/42844"
+            },
+            "show": {
+                "href": "https://api.tvmaze.com/shows/466",
+                "name": "Columbo"
+            }
+        }
+    },
+    {
+        "id": 42845,
+        "url": "https://www.tvmaze.com/episodes/42845/columbo-1989-04-03-sex-and-the-married-detective",
+        "name": "Sex and the Married Detective",
+        "season": 1989,
+        "seasonNumber": 8,
+        "number": 3,
+        "type": "regular",
+        "airdate": "1989-04-03",
+        "airtime": "12:00",
+        "airstamp": "1989-04-03T16:00:00+00:00",
+        "runtime": 120,
+        "rating": {
+            "average": 8.8
+        },
+        "image": {
+            "medium": "https://static.tvmaze.com/uploads/images/medium_landscape/351/879351.jpg",
+            "original": "https://static.tvmaze.com/uploads/images/original_untouched/351/879351.jpg"
+        },
+        "summary": "When a successful sex therapist with a best selling book and a hit TV show is crushed to learn her business partner/lover is cheating on her, she plots appropriate revenge.",
+        "aiDescription": "A famous sex therapist with a bestselling book and a hit TV show learns her partner and lover is cheating, then plots a fitting revenge. Columbo gets some free advice he did not ask for.",
+        "epg": {
+            "title": "Columbo",
+            "desc": "The disheveled detective gets some free advice from a world-famous sex therapist."
+        },
+        "_links": {
+            "self": {
+                "href": "https://api.tvmaze.com/episodes/42845"
+            },
+            "show": {
+                "href": "https://api.tvmaze.com/shows/466",
+                "name": "Columbo"
+            }
+        }
+    },
+    {
+        "id": 42846,
+        "url": "https://www.tvmaze.com/episodes/42846/columbo-1989-05-01-grand-deceptions",
+        "name": "Grand Deceptions",
+        "season": 1989,
+        "seasonNumber": 8,
+        "number": 4,
+        "type": "regular",
+        "airdate": "1989-05-01",
+        "airtime": "12:00",
+        "airstamp": "1989-05-01T16:00:00+00:00",
+        "runtime": 120,
+        "rating": {
+            "average": 9
+        },
+        "image": {
+            "medium": "https://static.tvmaze.com/uploads/images/medium_landscape/351/879795.jpg",
+            "original": "https://static.tvmaze.com/uploads/images/original_untouched/351/879795.jpg"
+        },
+        "summary": "After the head of a private paramilitary think tank who is embezzling funds murders a blackmailer, he has to match wits with the persistent Lieutenant Columbo.",
+        "aiDescription": "The head of a private paramilitary think tank, already embezzling funds, murders a blackmailing sergeant major at a training camp. Columbo is not impressed by the uniform.",
+        "epg": {
+            "title": "Columbo",
+            "desc": "The detective is called in to investigate the death of a sergeant major at a training camp."
+        },
+        "_links": {
+            "self": {
+                "href": "https://api.tvmaze.com/episodes/42846"
+            },
+            "show": {
+                "href": "https://api.tvmaze.com/shows/466",
+                "name": "Columbo"
+            }
+        }
+    },
+    {
+        "id": 42847,
+        "url": "https://www.tvmaze.com/episodes/42847/columbo-1989-11-25-murder-a-self-portrait",
+        "name": "Murder, a Self Portrait",
+        "season": 1989,
+        "seasonNumber": 9,
+        "number": 1,
+        "type": "regular",
+        "airdate": "1989-11-25",
+        "airtime": "12:00",
+        "airstamp": "1989-11-25T17:00:00+00:00",
+        "runtime": 120,
+        "rating": {
+            "average": 9.3
+        },
+        "image": {
+            "medium": "https://static.tvmaze.com/uploads/images/medium_landscape/352/882024.jpg",
+            "original": "https://static.tvmaze.com/uploads/images/original_untouched/352/882024.jpg"
+        },
+        "summary": "Columbo investigates the apparent drowning of a famous painter's first wife.",
+        "aiDescription": "Columbo investigates the apparent drowning of a famous painter's ex-wife. The portrait and the police report do not agree.",
+        "epg": {
+            "title": "Columbo",
+            "desc": "Homicide detective Lieutenant Columbo investigates the murder of a famous painter's ex-wife."
+        },
+        "_links": {
+            "self": {
+                "href": "https://api.tvmaze.com/episodes/42847"
+            },
+            "show": {
+                "href": "https://api.tvmaze.com/shows/466",
+                "name": "Columbo"
+            }
+        }
+    },
+    {
+        "id": 42848,
+        "url": "https://www.tvmaze.com/episodes/42848/columbo-1990-01-20-columbo-cries-wolf",
+        "name": "Columbo Cries Wolf",
+        "season": 1990,
+        "seasonNumber": 9,
+        "number": 2,
+        "type": "regular",
+        "airdate": "1990-01-20",
+        "airtime": "12:00",
+        "airstamp": "1990-01-20T17:00:00+00:00",
+        "runtime": 120,
+        "rating": {
+            "average": 9.4
+        },
+        "image": {
+            "medium": "https://static.tvmaze.com/uploads/images/medium_landscape/352/882099.jpg",
+            "original": "https://static.tvmaze.com/uploads/images/original_untouched/352/882099.jpg"
+        },
+        "summary": "When Dian Hunter, the publisher of the men's magazine \"Bachelor's World\", wants to sell her stock to a media tycoon, her adulterous partner Sean Brantley objects. Soon afterwards, Miss Hunter apparently disappears on a London-bound flight.",
+        "aiDescription": "When the publisher of a men's magazine wants to sell her stock, her adulterous partner objects, and she soon vanishes on a London-bound flight. Columbo investigates a disappearance that may be a murder, or a very expensive bluff.",
+        "epg": {
+            "title": "Columbo",
+            "desc": "Columbo investigates the disappearance of the director of a men's magazine."
+        },
+        "_links": {
+            "self": {
+                "href": "https://api.tvmaze.com/episodes/42848"
+            },
+            "show": {
+                "href": "https://api.tvmaze.com/shows/466",
+                "name": "Columbo"
+            }
+        }
+    },
+    {
+        "id": 42849,
+        "url": "https://www.tvmaze.com/episodes/42849/columbo-1990-02-10-agenda-for-murder",
+        "name": "Agenda for Murder",
+        "season": 1990,
+        "seasonNumber": 9,
+        "number": 3,
+        "type": "regular",
+        "airdate": "1990-02-10",
+        "airtime": "12:00",
+        "airstamp": "1990-02-10T17:00:00+00:00",
+        "runtime": 120,
+        "rating": {
+            "average": 9
+        },
+        "image": {
+            "medium": "https://static.tvmaze.com/uploads/images/medium_landscape/353/882656.jpg",
+            "original": "https://static.tvmaze.com/uploads/images/original_untouched/353/882656.jpg"
+        },
+        "summary": "This time Columbo is put on a murder that was made to look like a suicide. However, he notices some loose ends, and asks a lawyer and a governor to clear these problems up.",
+        "aiDescription": "A notorious racketeer facing indictment turns up an apparent suicide, but Columbo sees loose ends. He takes his questions to a lawyer and a governor who would rather the case stay closed.",
+        "epg": {
+            "title": "Columbo",
+            "desc": "The disheveled detective investigates the apparent suicide of a notorious racketeer who was facing an indictment."
+        },
+        "_links": {
+            "self": {
+                "href": "https://api.tvmaze.com/episodes/42849"
+            },
+            "show": {
+                "href": "https://api.tvmaze.com/shows/466",
+                "name": "Columbo"
+            }
+        }
+    },
+    {
+        "id": 42850,
+        "url": "https://www.tvmaze.com/episodes/42850/columbo-1990-03-31-rest-in-peace-mrs-columbo",
+        "name": "Rest in Peace, Mrs. Columbo",
+        "season": 1990,
+        "seasonNumber": 9,
+        "number": 4,
+        "type": "regular",
+        "airdate": "1990-03-31",
+        "airtime": "12:00",
+        "airstamp": "1990-03-31T17:00:00+00:00",
+        "runtime": 120,
+        "rating": {
+            "average": 9.4
+        },
+        "image": {
+            "medium": "https://static.tvmaze.com/uploads/images/medium_landscape/353/883145.jpg",
+            "original": "https://static.tvmaze.com/uploads/images/original_untouched/353/883145.jpg"
+        },
+        "summary": "A woman who blames Columbo for the loss of her husband sets out to get back at him.",
+        "aiDescription": "When a crooked estate agent dies in prison, his widow kills the informant who put him there and then sets her sights on Lieutenant Columbo. She blames him for the loss of her husband, and she wants him to know it.",
+        "epg": {
+            "title": "Columbo",
+            "desc": "When a crooked estate agent dies in prison, his widow vows to exact her revenge on the two men that put him there. After killing her husband's informing boss, she sets her sights on Lieutenant Columbo."
+        },
+        "_links": {
+            "self": {
+                "href": "https://api.tvmaze.com/episodes/42850"
+            },
+            "show": {
+                "href": "https://api.tvmaze.com/shows/466",
+                "name": "Columbo"
+            }
+        }
+    },
+    {
+        "id": 42851,
+        "url": "https://www.tvmaze.com/episodes/42851/columbo-1990-04-28-uneasy-lies-the-crown",
+        "name": "Uneasy Lies the Crown",
+        "season": 1990,
+        "seasonNumber": 9,
+        "number": 5,
+        "type": "regular",
+        "airdate": "1990-04-28",
+        "airtime": "12:00",
+        "airstamp": "1990-04-28T16:00:00+00:00",
+        "runtime": 120,
+        "rating": {
+            "average": 8.8
+        },
+        "image": {
+            "medium": "https://static.tvmaze.com/uploads/images/medium_landscape/353/884710.jpg",
+            "original": "https://static.tvmaze.com/uploads/images/original_untouched/353/884710.jpg"
+        },
+        "summary": "The unsuccessful junior partner in a dental group, a bad husband and degenerate gambler, faces divorce and ostracism from his father-in-law's firm.",
+        "aiDescription": "A dentist, bad husband, and degenerate gambler faces divorce and ruin, so he frames his wife for murder to keep his image and expensive lifestyle. Columbo is not buying the bedside manner.",
+        "epg": {
+            "title": "Columbo",
+            "desc": "A dentist frames his wife for a murder in order to keep up his image and expensive lifestyle."
+        },
+        "_links": {
+            "self": {
+                "href": "https://api.tvmaze.com/episodes/42851"
+            },
+            "show": {
+                "href": "https://api.tvmaze.com/shows/466",
+                "name": "Columbo"
+            }
+        }
+    },
+    {
+        "id": 42852,
+        "url": "https://www.tvmaze.com/episodes/42852/columbo-1990-05-14-murder-in-malibu",
+        "name": "Murder in Malibu",
+        "season": 1990,
+        "seasonNumber": 9,
+        "number": 6,
+        "type": "regular",
+        "airdate": "1990-05-14",
+        "airtime": "12:00",
+        "airstamp": "1990-05-14T16:00:00+00:00",
+        "runtime": 120,
+        "rating": {
+            "average": 8.8
+        },
+        "image": {
+            "medium": "https://static.tvmaze.com/uploads/images/medium_landscape/354/887179.jpg",
+            "original": "https://static.tvmaze.com/uploads/images/original_untouched/354/887179.jpg"
+        },
+        "summary": "A successful writer of romance novels who is involved with a young, ambitious womanizer, is found shot to death in her Malibu home.",
+        "aiDescription": "A famous romance novelist is shot dead in her Malibu home in what looks like a robbery, after getting involved with a young, ambitious womanizer. Columbo reads the scene like a bad last chapter.",
+        "epg": {
+            "title": "Columbo",
+            "desc": "A famous romance novelist is shot dead in the course of what looks like a robbery."
+        },
+        "_links": {
+            "self": {
+                "href": "https://api.tvmaze.com/episodes/42852"
+            },
+            "show": {
+                "href": "https://api.tvmaze.com/shows/466",
+                "name": "Columbo"
+            }
+        }
+    },
+    {
+        "id": 42853,
+        "url": "https://www.tvmaze.com/episodes/42853/columbo-1990-12-09-columbo-goes-to-college",
+        "name": "Columbo Goes to College",
+        "season": 1990,
+        "seasonNumber": 10,
+        "number": 1,
+        "type": "regular",
+        "airdate": "1990-12-09",
+        "airtime": "12:00",
+        "airstamp": "1990-12-09T17:00:00+00:00",
+        "runtime": 120,
+        "rating": {
+            "average": 9
+        },
+        "image": {
+            "medium": "https://static.tvmaze.com/uploads/images/medium_landscape/354/887192.jpg",
+            "original": "https://static.tvmaze.com/uploads/images/original_untouched/354/887192.jpg"
+        },
+        "summary": "Columbo is invited as guest speaker in a Criminology course and squares off against two cunning students, who are confident they have duped the lieutenant with various leads, when their professor is found murdered.",
+        "aiDescription": "Invited to give a criminology lecture, Columbo instead investigates the murder of a professor, squared off against two students who think they have already outsmarted him. The assignment is harder than they expected.",
+        "epg": {
+            "title": "Columbo",
+            "desc": "The rumpled lieutenant is invited to give a college lecture on criminology but ends up investigating the murder of one of the institution's professors."
+        },
+        "_links": {
+            "self": {
+                "href": "https://api.tvmaze.com/episodes/42853"
+            },
+            "show": {
+                "href": "https://api.tvmaze.com/shows/466",
+                "name": "Columbo"
+            }
+        }
+    },
+    {
+        "id": 42854,
+        "url": "https://www.tvmaze.com/episodes/42854/columbo-1991-02-20-caution-murder-can-be-hazardous-to-your-health",
+        "name": "Caution: Murder Can Be Hazardous to Your Health",
+        "season": 1991,
+        "seasonNumber": 10,
+        "number": 2,
+        "type": "regular",
+        "airdate": "1991-02-20",
+        "airtime": "12:00",
+        "airstamp": "1991-02-20T17:00:00+00:00",
+        "runtime": 120,
+        "rating": {
+            "average": 8.8
+        },
+        "image": {
+            "medium": "https://static.tvmaze.com/uploads/images/medium_landscape/355/888597.jpg",
+            "original": "https://static.tvmaze.com/uploads/images/original_untouched/355/888597.jpg"
+        },
+        "summary": "Columbo investigates a self-proclaimed security expert turned crime show host for the murder of a rival with incriminating evidence of pornography.",
+        "aiDescription": "A crime-show host and self-proclaimed security expert murders a rival who had incriminating evidence against him. Columbo is not afraid of the ratings.",
+        "epg": {
+            "title": "Columbo",
+            "desc": "Columbo investigates the murder of a crime show host's rival with incriminating evidence."
+        },
+        "_links": {
+            "self": {
+                "href": "https://api.tvmaze.com/episodes/42854"
+            },
+            "show": {
+                "href": "https://api.tvmaze.com/shows/466",
+                "name": "Columbo"
+            }
+        }
+    },
+    {
+        "id": 42855,
+        "url": "https://www.tvmaze.com/episodes/42855/columbo-1991-04-29-columbo-and-the-murder-of-a-rock-star",
+        "name": "Columbo and the Murder of a Rock Star",
+        "season": 1991,
+        "seasonNumber": 10,
+        "number": 3,
+        "type": "regular",
+        "airdate": "1991-04-29",
+        "airtime": "12:00",
+        "airstamp": "1991-04-29T16:00:00+00:00",
+        "runtime": 120,
+        "rating": {
+            "average": 9.3
+        },
+        "image": {
+            "medium": "https://static.tvmaze.com/uploads/images/medium_landscape/355/889287.jpg",
+            "original": "https://static.tvmaze.com/uploads/images/original_untouched/355/889287.jpg"
+        },
+        "summary": "Columbo is pitted against an equally brilliant, nationally recognized criminal defense lawyer who murders his rock star girlfriend when he discovers she is seeing another man.",
+        "aiDescription": "A nationally known criminal defense lawyer murders his rock-star girlfriend when he discovers she is seeing another man. Columbo is pitted against someone who has beaten the system before.",
+        "epg": {
+            "title": "Columbo",
+            "desc": "Columbo is put to the test against an equally brilliant, criminal defense lawyer who murders his rock star girlfriend."
+        },
+        "_links": {
+            "self": {
+                "href": "https://api.tvmaze.com/episodes/42855"
+            },
+            "show": {
+                "href": "https://api.tvmaze.com/shows/466",
+                "name": "Columbo"
+            }
+        }
+    },
+    {
+        "id": 42856,
+        "url": "https://www.tvmaze.com/episodes/42856/columbo-1991-12-15-death-hits-the-jackpot",
+        "name": "Death Hits the Jackpot",
+        "season": 1991,
+        "seasonNumber": 10,
+        "number": 4,
+        "type": "regular",
+        "airdate": "1991-12-15",
+        "airtime": "12:00",
+        "airstamp": "1991-12-15T17:00:00+00:00",
+        "runtime": 120,
+        "rating": {
+            "average": 9
+        },
+        "image": {
+            "medium": "https://static.tvmaze.com/uploads/images/medium_landscape/355/889370.jpg",
+            "original": "https://static.tvmaze.com/uploads/images/original_untouched/355/889370.jpg"
+        },
+        "summary": "Freddie Brower, a down-on-his-luck photographer in the final stages of a divorce, wins $30 million in the lottery. In order to not share it with his wife before the divorce is finalized, he arranges for his uncle Leon to cash in the ticket and give Freddy the money after the divorce. But uncle Leon Lamarr has ideas of his own.",
+        "aiDescription": "Down-on-his-luck photographer Freddie Brower wins $30 million and has his uncle cash the ticket so his soon-to-be ex-wife cannot claim a share. Uncle Leon has ideas of his own, and Columbo has questions about a winning ticket and a dead nephew.",
+        "epg": {
+            "title": "Columbo",
+            "desc": "A police detective questions a jewelry-store owner whose late nephew had a winning lottery ticket."
+        },
+        "_links": {
+            "self": {
+                "href": "https://api.tvmaze.com/episodes/42856"
+            },
+            "show": {
+                "href": "https://api.tvmaze.com/shows/466",
+                "name": "Columbo"
+            }
+        }
+    },
+    {
+        "id": 42857,
+        "url": "https://www.tvmaze.com/episodes/42857/columbo-1992-03-15-no-time-to-die",
+        "name": "No Time to Die",
+        "season": 1992,
+        "seasonNumber": 10,
+        "number": 5,
+        "type": "regular",
+        "airdate": "1992-03-15",
+        "airtime": "12:00",
+        "airstamp": "1992-03-15T17:00:00+00:00",
+        "runtime": 120,
+        "rating": {
+            "average": 9
+        },
+        "image": {
+            "medium": "https://static.tvmaze.com/uploads/images/medium_landscape/357/893857.jpg",
+            "original": "https://static.tvmaze.com/uploads/images/original_untouched/357/893857.jpg"
+        },
+        "summary": "Columbo attends his nephew's wedding and as the couple get ready to leave on their honeymoon, the bride disappears; Columbo investigates and suspects his nephew may have made a few enemies on the police force.",
+        "aiDescription": "Columbo attends his nephew's wedding, and as the couple leave for their honeymoon the bride disappears. He suspects his nephew may have made a few enemies on the police force.",
+        "epg": {
+            "title": "Columbo",
+            "desc": "Columbo attends his nephew's wedding and as the couple get ready to leave on their honeymoon, the bride disappears; Columbo investigates and suspects his nephew may have made a few enemies on the police force."
+        },
+        "_links": {
+            "self": {
+                "href": "https://api.tvmaze.com/episodes/42857"
+            },
+            "show": {
+                "href": "https://api.tvmaze.com/shows/466",
+                "name": "Columbo"
+            }
+        }
+    },
+    {
+        "id": 42858,
+        "url": "https://www.tvmaze.com/episodes/42858/columbo-1992-11-22-a-bird-in-the-hand",
+        "name": "A Bird in the Hand...",
+        "season": 1992,
+        "seasonNumber": 10,
+        "number": 6,
+        "type": "regular",
+        "airdate": "1992-11-22",
+        "airtime": "12:00",
+        "airstamp": "1992-11-22T17:00:00+00:00",
+        "runtime": 120,
+        "rating": {
+            "average": 9
+        },
+        "image": {
+            "medium": "https://static.tvmaze.com/uploads/images/medium_landscape/357/894771.jpg",
+            "original": "https://static.tvmaze.com/uploads/images/original_untouched/357/894771.jpg"
+        },
+        "summary": "Harold likes to gamble, but as a rule he loses and he is heavily in debt. His uncle is the famous Big Fred, owner of a football team and a millionaire, but Harold cannot get a dime from him. Harold decides to kill his uncle with a pipe bomb under his car, then finds Lt. Columbo already interested in the car with the bomb.",
+        "aiDescription": "Deep in debt, Harold plants a pipe bomb under his millionaire uncle's car, then learns Big Fred died in a hit-and-run instead. Columbo is already interested in the car, the bomb, and whoever is rewriting the accident.",
+        "epg": {
+            "title": "Columbo",
+            "desc": "Columbo investigates a hit-and-run, followed by a car explosion."
+        },
+        "_links": {
+            "self": {
+                "href": "https://api.tvmaze.com/episodes/42858"
+            },
+            "show": {
+                "href": "https://api.tvmaze.com/shows/466",
+                "name": "Columbo"
+            }
+        }
+    },
+    {
+        "id": 42859,
+        "url": "https://www.tvmaze.com/episodes/42859/columbo-1993-10-31-its-all-in-the-game",
+        "name": "It's All in the Game",
+        "season": 1993,
+        "seasonNumber": 10,
+        "number": 7,
+        "type": "regular",
+        "airdate": "1993-10-31",
+        "airtime": "12:00",
+        "airstamp": "1993-10-31T17:00:00+00:00",
+        "runtime": 120,
+        "rating": {
+            "average": 8.8
+        },
+        "image": {
+            "medium": "https://static.tvmaze.com/uploads/images/medium_landscape/358/896543.jpg",
+            "original": "https://static.tvmaze.com/uploads/images/original_untouched/358/896543.jpg"
+        },
+        "summary": "Lauren Staton and Lisa Martin kill their two-timing lover Nick Franco. Lauren pulled the trigger and they made it look like a burglary, both with solid alibis. Lt. Columbo is attracted to Lauren, who buys him gifts to keep him off her trail, but the physical evidence still points back to her.",
+        "aiDescription": "Two women kill their two-timing lover, stage a burglary, and back it with solid alibis; one of them tries to seduce Columbo off the trail. He is flattered, but the physical evidence still points home.",
+        "epg": {
+            "title": "Columbo",
+            "desc": "Two women kill their two-timing lover but have solid alibis; one of the women tries to seduce Columbo to keep him off her trail."
+        },
+        "_links": {
+            "self": {
+                "href": "https://api.tvmaze.com/episodes/42859"
+            },
+            "show": {
+                "href": "https://api.tvmaze.com/shows/466",
+                "name": "Columbo"
+            }
+        }
+    },
+    {
+        "id": 42860,
+        "url": "https://www.tvmaze.com/episodes/42860/columbo-1994-01-10-butterfly-in-shades-of-grey",
+        "name": "Butterfly in Shades of Grey",
+        "season": 1994,
+        "seasonNumber": 10,
+        "number": 8,
+        "type": "regular",
+        "airdate": "1994-01-10",
+        "airtime": "12:00",
+        "airstamp": "1994-01-10T17:00:00+00:00",
+        "runtime": 120,
+        "rating": {
+            "average": 8.8
+        },
+        "image": {
+            "medium": "https://static.tvmaze.com/uploads/images/medium_landscape/358/896979.jpg",
+            "original": "https://static.tvmaze.com/uploads/images/original_untouched/358/896979.jpg"
+        },
+        "summary": "L.A. radio moderator Fielding Chase kills Gerry Winters, a member of his staff who tried to help Chase's daughter Victoria (also a staff member) to leave her father and become a novelist in New York. Chase presents a fine alibi: Winters was shot dead while speaking to him on the phone, even the shooting was recorded on his answering machine. Everything seems perfect, but will Lt. Columbo really believe this story?",
+        "aiDescription": "Radio host Fielding Chase kills a staffer who tried to help Chase's daughter leave him, then presents a phone-call alibi complete with the shooting on his answering machine. Columbo is not a member of the audience.",
+        "epg": {
+            "title": "Columbo",
+            "desc": "Columbo investigates a case involving argumentative radio talk show host Fielding Chase."
+        },
+        "_links": {
+            "self": {
+                "href": "https://api.tvmaze.com/episodes/42860"
+            },
+            "show": {
+                "href": "https://api.tvmaze.com/shows/466",
+                "name": "Columbo"
+            }
+        }
+    },
+    {
+        "id": 42861,
+        "url": "https://www.tvmaze.com/episodes/42861/columbo-1994-05-02-undercover",
+        "name": "Undercover",
+        "season": 1994,
+        "seasonNumber": 10,
+        "number": 9,
+        "type": "regular",
+        "airdate": "1994-05-02",
+        "airtime": "12:00",
+        "airstamp": "1994-05-02T16:00:00+00:00",
+        "runtime": 120,
+        "rating": {
+            "average": 8.8
+        },
+        "image": {
+            "medium": "https://static.tvmaze.com/uploads/images/medium_landscape/359/897767.jpg",
+            "original": "https://static.tvmaze.com/uploads/images/original_untouched/359/897767.jpg"
+        },
+        "summary": "Lieutenant Columbo investigates men and women who are being killed over pieces of a photo they have, that shows where 4 million dollars in stolen money is hidden.",
+        "aiDescription": "Columbo investigates an unusual double murder in which two men appear to have killed each other, while others die over pieces of a photo that maps $4 million in stolen money. Nobody in this picture is telling the whole truth.",
+        "epg": {
+            "title": "Columbo",
+            "desc": "The disheveled detective sets out to solve an unusual double murder in which two men have apparently killed each other."
+        },
+        "_links": {
+            "self": {
+                "href": "https://api.tvmaze.com/episodes/42861"
+            },
+            "show": {
+                "href": "https://api.tvmaze.com/shows/466",
+                "name": "Columbo"
+            }
+        }
+    },
+    {
+        "id": 42862,
+        "url": "https://www.tvmaze.com/episodes/42862/columbo-1995-05-08-strange-bedfellows",
+        "name": "Strange Bedfellows",
+        "season": 1995,
+        "seasonNumber": 10,
+        "number": 10,
+        "type": "regular",
+        "airdate": "1995-05-08",
+        "airtime": "12:00",
+        "airstamp": "1995-05-08T16:00:00+00:00",
+        "runtime": 120,
+        "rating": {
+            "average": 8.8
+        },
+        "image": {
+            "medium": "https://static.tvmaze.com/uploads/images/medium_landscape/359/898639.jpg",
+            "original": "https://static.tvmaze.com/uploads/images/original_untouched/359/898639.jpg"
+        },
+        "summary": "When Graham McVeigh kills his brother, frames a mob bookie for the crime, then kills the bookie and claims self-defense, he finds himself facing trouble from both Columbo and the bookie's superior in the mob.",
+        "aiDescription": "Graham McVeigh kills his brother, frames a mob bookie, then kills the bookie and claims self-defense. He finds himself squeezed between Columbo and the bookie's boss.",
+        "epg": {
+            "title": "Columbo",
+            "desc": "The detective is put on the case of a man who murders his brother."
+        },
+        "_links": {
+            "self": {
+                "href": "https://api.tvmaze.com/episodes/42862"
+            },
+            "show": {
+                "href": "https://api.tvmaze.com/shows/466",
+                "name": "Columbo"
+            }
+        }
+    },
+    {
+        "id": 42863,
+        "url": "https://www.tvmaze.com/episodes/42863/columbo-1997-05-15-a-trace-of-murder",
+        "name": "A Trace of Murder",
+        "season": 1997,
+        "seasonNumber": 10,
+        "number": 11,
+        "type": "regular",
+        "airdate": "1997-05-15",
+        "airtime": "12:00",
+        "airstamp": "1997-05-15T16:00:00+00:00",
+        "runtime": 120,
+        "rating": {
+            "average": 8.5
+        },
+        "image": {
+            "medium": "https://static.tvmaze.com/uploads/images/medium_landscape/360/902150.jpg",
+            "original": "https://static.tvmaze.com/uploads/images/original_untouched/360/902150.jpg"
+        },
+        "summary": "A beautiful woman and her forensic expert boyfriend try to frame her very rich husband for murder.",
+        "aiDescription": "A woman and her forensic-expert boyfriend try to frame her rich husband for a stockbroker's murder. Columbo matches wits with someone who knows exactly how the lab is supposed to look.",
+        "epg": {
+            "title": "Columbo",
+            "desc": "Columbo matches wits with a forensics specialist, helping his girlfriend to frame her husband for a stockbroker's murder."
+        },
+        "_links": {
+            "self": {
+                "href": "https://api.tvmaze.com/episodes/42863"
+            },
+            "show": {
+                "href": "https://api.tvmaze.com/shows/466",
+                "name": "Columbo"
+            }
+        }
+    },
+    {
+        "id": 42864,
+        "url": "https://www.tvmaze.com/episodes/42864/columbo-1998-10-08-ashes-to-ashes",
+        "name": "Ashes to Ashes",
+        "season": 1998,
+        "seasonNumber": 10,
+        "number": 12,
+        "type": "regular",
+        "airdate": "1998-10-08",
+        "airtime": "12:00",
+        "airstamp": "1998-10-08T16:00:00+00:00",
+        "runtime": 120,
+        "rating": {
+            "average": 8.5
+        },
+        "image": {
+            "medium": "https://static.tvmaze.com/uploads/images/medium_landscape/361/903053.jpg",
+            "original": "https://static.tvmaze.com/uploads/images/original_untouched/361/903053.jpg"
+        },
+        "summary": "After a much maligned Hollywood gossip columnist is murdered by her former lover, Columbo tries to find a way to prove he was responsible for the crime.",
+        "aiDescription": "A flamboyant Hollywood gossip columnist is murdered by her former lover. Columbo has to prove a man who lives for the spotlight was also in the dark when it counted.",
+        "epg": {
+            "title": "Columbo",
+            "desc": "The inimitable cop must prove that a flamboyant Hollywood gossip reporter was murdered by her former lover."
+        },
+        "_links": {
+            "self": {
+                "href": "https://api.tvmaze.com/episodes/42864"
+            },
+            "show": {
+                "href": "https://api.tvmaze.com/shows/466",
+                "name": "Columbo"
+            }
+        }
+    },
+    {
+        "id": 42865,
+        "url": "https://www.tvmaze.com/episodes/42865/columbo-2001-03-12-murder-with-too-many-notes",
+        "name": "Murder with Too Many Notes",
+        "season": 2001,
+        "seasonNumber": 10,
+        "number": 13,
+        "type": "regular",
+        "airdate": "2001-03-12",
+        "airtime": "12:00",
+        "airstamp": "2001-03-12T17:00:00+00:00",
+        "runtime": 120,
+        "rating": {
+            "average": 8.5
+        },
+        "image": {
+            "medium": "https://static.tvmaze.com/uploads/images/medium_landscape/361/903600.jpg",
+            "original": "https://static.tvmaze.com/uploads/images/original_untouched/361/903600.jpg"
+        },
+        "summary": "A Hollywood film composer and conductor murders a talented musician who has been ghostwriting most of his work in recent years.",
+        "aiDescription": "A Hollywood film composer and conductor, jealous of the young musician who has been ghostwriting his work, murders him. The score does not add up.",
+        "epg": {
+            "title": "Columbo",
+            "desc": "A Hollywood film composer and conductor murders a talented, young musician out of jealousy."
+        },
+        "_links": {
+            "self": {
+                "href": "https://api.tvmaze.com/episodes/42865"
+            },
+            "show": {
+                "href": "https://api.tvmaze.com/shows/466",
+                "name": "Columbo"
+            }
+        }
+    },
+    {
+        "id": 42866,
+        "url": "https://www.tvmaze.com/episodes/42866/columbo-2003-01-30-columbo-likes-the-nightlife",
+        "name": "Columbo Likes the Nightlife",
+        "season": 2003,
+        "seasonNumber": 10,
+        "number": 14,
+        "type": "regular",
+        "airdate": "2003-01-30",
+        "airtime": "12:00",
+        "airstamp": "2003-01-30T17:00:00+00:00",
+        "runtime": 120,
+        "rating": {
+            "average": 8.5
+        },
+        "image": {
+            "medium": "https://static.tvmaze.com/uploads/images/medium_landscape/361/903712.jpg",
+            "original": "https://static.tvmaze.com/uploads/images/original_untouched/361/903712.jpg"
+        },
+        "summary": "Columbo gets a taste of the Los Angeles rave scene as he investigates the apparent suicide of a tabloid reporter.",
+        "aiDescription": "Columbo gets a taste of the Los Angeles rave scene while investigating the apparent suicide of a tabloid reporter. The club is loud; the story is not that simple.",
+        "epg": {
+            "title": "Columbo",
+            "desc": "Columbo investigates the apparent suicide of a tabloid reporter in the Los Angeles rave scene."
+        },
+        "_links": {
+            "self": {
+                "href": "https://api.tvmaze.com/episodes/42866"
+            },
+            "show": {
+                "href": "https://api.tvmaze.com/shows/466",
+                "name": "Columbo"
+            }
+        }
+    }
+]

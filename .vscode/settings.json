@@ -1,0 +1,13 @@
+{
+  "java.jdt.ls.java.home": "/usr/lib/jvm/java-25-openjdk-arm64",
+  "java.configuration.runtimes": [
+    {
+      "name": "JavaSE-25",
+      "path": "/usr/lib/jvm/java-25-openjdk-arm64",
+      "default": true
+    }
+  ],
+  "java.project.referencedLibraries": [
+    "lib/**/*.jar"
+  ]
+}

@@ -1,0 +1,1 @@
+// https://epg.pw/api/epg.json?lang=en&date=20261130&channel_id=492943
