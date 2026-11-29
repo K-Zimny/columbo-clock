@@ -415,7 +415,7 @@ class ColumboCountdown {
 			header.setOpaque(false);
 			header.add(countdown, BorderLayout.NORTH);
 			JLabel why = label(
-					"<html>Know the next start so you aren't dropped mid-episode, or waiting for one you've already seen.</html>",
+					"<html>Know when the next Columbo starts so you aren't dropped mid-episode, or waiting for one you've already seen.</html>",
 					Font.PLAIN, 15, SECONDARY);
 			header.add(why, BorderLayout.SOUTH);
 			content.add(header, BorderLayout.NORTH);
