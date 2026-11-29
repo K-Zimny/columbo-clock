@@ -22,9 +22,17 @@ body {
 }
 
 h1 {
-  margin: 0 0 12px;
+  margin: 0;
   font-size: 1.55rem;
   font-weight: 700;
+}
+
+#why {
+  margin: 6px 0 14px;
+  color: var(--secondary);
+  font-size: 1.02rem;
+  line-height: 1.4;
+  max-width: 42em;
 }
 
 #status {

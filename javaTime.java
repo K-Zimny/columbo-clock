@@ -411,7 +411,14 @@ class ColumboCountdown {
 			JPanel content = new JPanel(new BorderLayout(0, 12));
 			content.setBackground(BACKGROUND);
 			content.setBorder(BorderFactory.createEmptyBorder(18, 20, 16, 20));
-			content.add(countdown, BorderLayout.NORTH);
+			JPanel header = new JPanel(new BorderLayout(0, 4));
+			header.setOpaque(false);
+			header.add(countdown, BorderLayout.NORTH);
+			JLabel why = label(
+					"<html>Know the next start so you aren't dropped mid-episode, or waiting for one you've already seen.</html>",
+					Font.PLAIN, 15, SECONDARY);
+			header.add(why, BorderLayout.SOUTH);
+			content.add(header, BorderLayout.NORTH);
 			try {
 				Path photo = Path.of("2Columbo.jpg");
 				if (Files.isRegularFile(photo)) {
