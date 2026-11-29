@@ -5,11 +5,16 @@ import com.google.gson.JsonParser;
 import java.awt.BorderLayout;
 import java.awt.Color;
 import java.awt.Component;
+import java.awt.Cursor;
+import java.awt.Desktop;
 import java.awt.Dimension;
 import java.awt.Font;
 import java.awt.Graphics;
 import java.awt.Graphics2D;
 import java.awt.RenderingHints;
+import java.awt.font.TextAttribute;
+import java.awt.event.MouseAdapter;
+import java.awt.event.MouseEvent;
 import java.awt.event.WindowAdapter;
 import java.awt.event.WindowEvent;
 import java.io.IOException;
@@ -71,7 +76,7 @@ class ColumboCountdown {
 		}
 	}
 
-	record Details(String title, String originalDate, String imageUrl,
+	record Details(String title, String originalDate, String imageUrl, String pageUrl,
 			String seasonNumber, String episodeNumber, String aiDescription) {
 	}
 
@@ -110,7 +115,7 @@ class ColumboCountdown {
 						if (url.isEmpty())
 							url = field(image.getAsJsonObject(), "original");
 					}
-					catalog.put(description, new Details(title, field(row, "airdate"), url,
+					catalog.put(description, new Details(title, field(row, "airdate"), url, field(row, "url"),
 							field(row, "seasonNumber"), field(row, "number"), field(row, "aiDescription")));
 				}
 			}
@@ -267,6 +272,7 @@ class ColumboCountdown {
 		private final JPanel text = new JPanel();
 		private final FittedStill still = new FittedStill();
 		private String requestedImage = "";
+		private URI pageLink;
 
 		EpisodePanel(String heading) {
 			setBackground(new Color(0xF7F1E7));
@@ -288,6 +294,18 @@ class ColumboCountdown {
 				component.setAlignmentX(LEFT_ALIGNMENT);
 				text.add(component);
 			}
+			title.addMouseListener(new MouseAdapter() {
+				@Override
+				public void mouseClicked(MouseEvent event) {
+					if (pageLink == null || !Desktop.isDesktopSupported())
+						return;
+					try {
+						Desktop.getDesktop().browse(pageLink);
+					} catch (IOException ignored) {
+						// Opening the browser is optional.
+					}
+				}
+			});
 			add(text, BorderLayout.CENTER);
 			still.setVisible(false);
 			add(still, BorderLayout.WEST);
@@ -307,6 +325,7 @@ class ColumboCountdown {
 					numbered ? "Season " + details.seasonNumber() + " · Episode " + details.episodeNumber() : "");
 			if (slot == null) {
 				title.setText(fallback);
+				setPageLink("");
 				metadata.setText("");
 				synopsis.setText("");
 				fitStill();
@@ -314,6 +333,7 @@ class ColumboCountdown {
 			}
 			title.setText(details != null ? details.title()
 					: slot.program().isBlank() ? "Unidentified program" : slot.program());
+			setPageLink(details != null ? details.pageUrl() : "");
 			String original = "";
 			if (details != null && !details.originalDate().isBlank()) {
 				original = details.originalDate();
@@ -339,6 +359,29 @@ class ColumboCountdown {
 		void setStill(BufferedImage image) {
 			still.setImage(image);
 			fitStill();
+		}
+
+		private void setPageLink(String url) {
+			URI link = null;
+			if (url != null && !url.isBlank()) {
+				try {
+					URI parsed = URI.create(url.strip());
+					if ("https".equalsIgnoreCase(parsed.getScheme()))
+						link = parsed;
+				} catch (IllegalArgumentException ignored) {
+					// Catalog URLs that are not absolute https are ignored.
+				}
+			}
+			pageLink = link;
+			title.setForeground(link == null ? INK : new Color(0x235378));
+			title.setCursor(Cursor.getPredefinedCursor(
+					link == null ? Cursor.DEFAULT_CURSOR : Cursor.HAND_CURSOR));
+			var attributes = new HashMap<TextAttribute, Object>(title.getFont().getAttributes());
+			if (link == null)
+				attributes.remove(TextAttribute.UNDERLINE);
+			else
+				attributes.put(TextAttribute.UNDERLINE, TextAttribute.UNDERLINE_ON);
+			title.setFont(title.getFont().deriveFont(attributes));
 		}
 
 		private void fitStill() {

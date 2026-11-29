@@ -34,6 +34,15 @@ function field(value) {
   return typeof value === "string" ? value.trim() : value == null ? "" : String(value).trim();
 }
 
+function httpsUrl(value) {
+  try {
+    const parsed = new URL(field(value));
+    return parsed.protocol === "https:" ? parsed.href : "";
+  } catch {
+    return "";
+  }
+}
+
 function isColumbo(slot) {
   return COLUMBO_TITLES.has((slot.program || "").trim().toLowerCase());
 }
@@ -64,6 +73,7 @@ function loadCatalog(episodes) {
       title,
       originalDate: field(row.airdate),
       imageUrl: field(row.image?.medium) || field(row.image?.original),
+      pageUrl: httpsUrl(row.url),
       seasonNumber: field(row.seasonNumber),
       episodeNumber: field(row.number),
       aiDescription: field(row.aiDescription),
@@ -155,9 +165,20 @@ function renderCard(label, slot, emptyText, includeTime) {
 
   const copy = document.createElement("div");
   const title = document.createElement("h3");
-  title.textContent = slot
+  const headingText = slot
     ? details?.title || slot.program || "Unidentified program"
     : emptyText;
+  if (details?.pageUrl) {
+    const link = document.createElement("a");
+    link.className = "title-link";
+    link.href = details.pageUrl;
+    link.target = "_blank";
+    link.rel = "noopener noreferrer";
+    link.textContent = headingText;
+    title.append(link);
+  } else {
+    title.textContent = headingText;
+  }
   copy.append(title);
 
   if (details?.seasonNumber && details?.episodeNumber) {
