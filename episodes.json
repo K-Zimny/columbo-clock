@@ -55,6 +55,10 @@
         },
         "summary": "A brilliant tort attorney gets rid of her boring husband by faking his kidnapping and keeping the ransom. The FBI may be fooled, but not Columbo.",
         "aiDescription": "A brilliant attorney fakes her husband's kidnapping and keeps the ransom. The FBI may be fooled, but Columbo is not.",
+        "epg": {
+            "title": "Ransom for a Dead Man",
+            "desc": "Lt. Columbo (Peter Falk) outwits a lawyer (Lee Grant) who has killed her husband but made it look like a kidnapping."
+        },
         "_links": {
             "self": {
                 "href": "https://api.tvmaze.com/episodes/42868"
@@ -86,6 +90,10 @@
         },
         "summary": "When one member of a mystery writing team wants to break from his less talented partner, he becomes the victim in a real-life murder mystery.",
         "aiDescription": "When one half of a mystery-writing team wants to dissolve the partnership, his less talented partner turns the split into a real murder. Columbo has to outthink a man who writes perfect crimes for a living.",
+        "epg": {
+            "title": "Columbo",
+            "desc": "A blackmailer interferes with a mystery writer's scheme to kill his former partner in a perfect crime."
+        },
         "_links": {
             "self": {
                 "href": "https://api.tvmaze.com/episodes/42800"
@@ -117,6 +125,10 @@
         },
         "summary": "When the CEO of a private detective agency threatens the wife of a publisher with blackmail and she threatens to expose him, he accidentally kills her.",
         "aiDescription": "The CEO of a private detective agency tries to blackmail a publisher's wife, then accidentally kills her when she threatens to expose him. Columbo picks apart an investigator who should have known how to cover his tracks.",
+        "epg": {
+            "title": "Columbo",
+            "desc": "Columbo investigates the case of an unfaithful wife who was murdered when she refused to be blackmailed."
+        },
         "_links": {
             "self": {
                 "href": "https://api.tvmaze.com/episodes/42801"
@@ -148,6 +160,10 @@
         },
         "summary": "A war hero shoots and kills his business partner; an easily manipulated young divorcee is the only witness.",
         "aiDescription": "A decorated war hero shoots his business partner, and the only witness is a young divorcee he can easily manipulate. Columbo is not as impressed by medals as everyone else.",
+        "epg": {
+            "title": "Columbo",
+            "desc": "No body, no weapon and a witness courted by the war hero she thinks committed murder, complicate a case."
+        },
         "_links": {
             "self": {
                 "href": "https://api.tvmaze.com/episodes/42802"
@@ -179,6 +195,10 @@
         },
         "summary": "A wealthy art collector is murdered, and all signs point to a robbery gone wrong. But the nephew's alibi is a little too convenient, and Columbo pulls a fast one to ferret out the killer.",
         "aiDescription": "A wealthy art collector is murdered in what looks like a robbery gone wrong, and his nephew's alibi is a little too convenient. Columbo pulls a fast one to ferret out the killer.",
+        "epg": {
+            "title": "Columbo",
+            "desc": "Columbo is caught in a case of stolen art and murder with evidence pointing to an innocent woman."
+        },
         "_links": {
             "self": {
                 "href": "https://api.tvmaze.com/episodes/42803"
@@ -210,6 +230,10 @@
         },
         "summary": "A mousy heiress murders her brother, pretending she thought he was a burglar. Lt. Columbo unravels her alibi.",
         "aiDescription": "A mousy heiress murders her brother and pretends she thought he was a burglar. Columbo unravels the alibi of a woman who has been underestimated her whole life.",
+        "epg": {
+            "title": "Columbo",
+            "desc": "A competition between bitter siblings for ownership of a family-owned corporation, after their father's untimely death, escalates into murder."
+        },
         "_links": {
             "self": {
                 "href": "https://api.tvmaze.com/episodes/42804"
