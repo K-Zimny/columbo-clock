@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T15:01:39.052589+00:00",
+  "updated": "2026-11-29T22:11:25.715994+00:00",
   "errors": [],
   "epg_list": [
     {
@@ -141,6 +141,86 @@
       "start_date": "2026-11-29T23:28:00+00:00",
       "title": "Prescription: Murder",
       "desc": "Despite an alibi, Lt. Columbo (Peter Falk) thinks that a smooth Hollywood psychiatrist (Gene Barry) has killed his wife.\",\"large\":\"Dr. Ray Flemming (Gene Barry) is a psychologist with a wealthy wife (Nina Foch). One night, at the couple's anniversary party, Ray receives a call from his patient and mistress, Joan (Katherine Justice). Ray's wife suspects that the two are having an affair and threate"
+    },
+    {
+      "start_date": "2026-11-30T01:19:00+00:00",
+      "title": "Ransom for a Dead Man",
+      "desc": "Lt. Columbo (Peter Falk) outwits a lawyer (Lee Grant) who has killed her husband but made it look like a kidnapping."
+    },
+    {
+      "start_date": "2026-11-30T03:06:00+00:00",
+      "title": "Columbo",
+      "desc": "A blackmailer interferes with a mystery writer's scheme to kill his former partner in a perfect crime."
+    },
+    {
+      "start_date": "2026-11-30T04:30:00+00:00",
+      "title": "Columbo",
+      "desc": "Columbo investigates the case of an unfaithful wife who was murdered when she refused to be blackmailed."
+    },
+    {
+      "start_date": "2026-11-30T05:56:00+00:00",
+      "title": "Columbo",
+      "desc": "No body, no weapon and a witness courted by the war hero she thinks committed murder, complicate a case."
+    },
+    {
+      "start_date": "2026-11-30T07:20:00+00:00",
+      "title": "Columbo",
+      "desc": "Columbo is caught in a case of stolen art and murder with evidence pointing to an innocent woman."
+    },
+    {
+      "start_date": "2026-11-30T08:43:00+00:00",
+      "title": "Columbo",
+      "desc": "A competition between bitter siblings for ownership of a family-owned corporation, after their father's untimely death, escalates into murder."
+    },
+    {
+      "start_date": "2026-11-30T10:07:00+00:00",
+      "title": "Columbo",
+      "desc": "An explosion kills an executive as he calls his wife from a car phone, and suspicion falls on a company attorney."
+    },
+    {
+      "start_date": "2026-11-30T11:30:00+00:00",
+      "title": "Columbo",
+      "desc": "Columbo excavates the area surrounding the newly poured foundation of a building to search for a corpse."
+    },
+    {
+      "start_date": "2026-11-30T12:53:00+00:00",
+      "title": "Columbo",
+      "desc": "A botanical collector involves his nephew in a kidnapping to break a trust fund, then murders him to finance his hobby."
+    },
+    {
+      "start_date": "2026-11-30T14:13:00+00:00",
+      "title": "Columbo",
+      "desc": "The mistress of a conductor becomes a target for murder after threatening to tell all to her lover's wife."
+    },
+    {
+      "start_date": "2026-11-30T15:57:00+00:00",
+      "title": "Columbo",
+      "desc": "A football-team manager (Robert Culp) establishes an electronic alibi for the murder of the team owner (Dean Stockwell) during a game; guests Valerie Harper, Susan Howard, James Gregory, Dean Jagger."
+    },
+    {
+      "start_date": "2026-11-30T17:17:00+00:00",
+      "title": "Columbo",
+      "desc": "Columbo journeys to London to observe Scotland Yard, but winds up investigating murders committed by two Shakespearean actors."
+    },
+    {
+      "start_date": "2026-11-30T19:08:00+00:00",
+      "title": "Columbo",
+      "desc": "The ongoing feud between an out-of-favor Hollywood actress and a gossip columnist results in murder. Guest star: Anne Baxter."
+    },
+    {
+      "start_date": "2026-11-30T20:26:00+00:00",
+      "title": "Columbo",
+      "desc": "A surgeon kills a nurse who suspects him of intentionally botching the heart surgery of his colleague, a cardiac expert."
+    },
+    {
+      "start_date": "2026-11-30T21:45:00+00:00",
+      "title": "Columbo",
+      "desc": "An American chess champion plays a private match with his challenger and kills him because the man is a better player."
+    },
+    {
+      "start_date": "2026-11-30T23:05:00+00:00",
+      "title": "Columbo",
+      "desc": "Twins (Martin Landau in a dual role) kill their wealthy uncle just before his marriage to a younger woman."
     }
   ]
 }
