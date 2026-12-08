@@ -1,82 +1,7 @@
 {
-  "updated": "2026-12-07T15:39:54.897385+00:00",
+  "updated": "2026-12-08T05:09:16.211564+00:00",
   "errors": [],
   "epg_list": [
-    {
-      "start_date": "2026-12-06T00:55:00+00:00",
-      "title": "Columbo",
-      "desc": "Lt. Columbo keeps a close watch on a physical-fitness fanatic suspected of murdering his business partner."
-    },
-    {
-      "start_date": "2026-12-06T02:48:00+00:00",
-      "title": "Columbo",
-      "desc": "A prominent photographer hatches a scheme to cover up his wife's murder with a phony kidnapping plot."
-    },
-    {
-      "start_date": "2026-12-06T04:33:00+00:00",
-      "title": "Columbo",
-      "desc": "A military-academy commandant murders to protect his career and prevent his school's conversion to a coed junior college."
-    },
-    {
-      "start_date": "2026-12-06T06:21:00+00:00",
-      "title": "Columbo",
-      "desc": "Columbo's Mexico cruise is disrupted when an automobile executive kills his blackmailing lover, the ship's singer, then frames a musician."
-    },
-    {
-      "start_date": "2026-12-06T08:13:00+00:00",
-      "title": "Columbo",
-      "desc": "After killing his mother-in-law, an electronics magnate's alibi is a video security system."
-    },
-    {
-      "start_date": "2026-12-06T09:36:00+00:00",
-      "title": "Columbo",
-      "desc": "A psychiatrist (George Hamilton) romances a wealthy patient (Lesley Ann Warren) then uses her in his alibi after killing her husband (Stephen Elliott)."
-    },
-    {
-      "start_date": "2026-12-06T10:58:00+00:00",
-      "title": "Columbo",
-      "desc": "A retired actress/dancer stages her wealthy husband's suicide after he refuses to finance her Broadway comeback."
-    },
-    {
-      "start_date": "2026-12-06T12:46:00+00:00",
-      "title": "Columbo",
-      "desc": "A foreign dignitary murders his rival then disguises the crime as part of a robbery blamed on college protesters."
-    },
-    {
-      "start_date": "2026-12-06T14:08:00+00:00",
-      "title": "Columbo",
-      "desc": "A cunning advertising consultant leading a double life as a spy tries to cover up the details of a homicide."
-    },
-    {
-      "start_date": "2026-12-06T15:56:00+00:00",
-      "title": "Columbo",
-      "desc": "A retired bullfighter credited with saving a young man from a bull arranges the death of the boy's father to protect his own reputation."
-    },
-    {
-      "start_date": "2026-12-06T17:18:00+00:00",
-      "title": "Columbo",
-      "desc": "A magician claims an airtight alibi -- being sealed in a tank of water -- in the murder of a blackmailing associate."
-    },
-    {
-      "start_date": "2026-12-06T18:59:00+00:00",
-      "title": "Columbo",
-      "desc": "Lt. Columbo's prime suspect in the case of a drowned yacht magnate also turns up dead."
-    },
-    {
-      "start_date": "2026-12-06T20:43:00+00:00",
-      "title": "Columbo",
-      "desc": "An egotistic TV detective matches wits with Columbo after murdering his producer, a former lover and current blackmailer."
-    },
-    {
-      "start_date": "2026-12-06T22:04:00+00:00",
-      "title": "Columbo",
-      "desc": "The curator (Joyce Van Patten) of a strapped family-owned museum stages a robbery, for insurance, then murders to hide her crime; guests Celeste Holm, Tim O'Connor."
-    },
-    {
-      "start_date": "2026-12-06T23:28:00+00:00",
-      "title": "Columbo",
-      "desc": "An accountant, embezzling to support his wife's lifestyle, murders his partner after the man discovers his crimes."
-    },
     {
       "start_date": "2026-12-07T00:49:00+00:00",
       "title": "Columbo",
@@ -146,6 +71,76 @@
       "start_date": "2026-12-07T22:46:00+00:00",
       "title": "Columbo",
       "desc": "A dentist frames his wife for a murder in order to keep up his image and expensive lifestyle."
+    },
+    {
+      "start_date": "2026-12-08T00:33:00+00:00",
+      "title": "Columbo",
+      "desc": "A famous romance novelist is shot dead in the course of what looks like a robbery."
+    },
+    {
+      "start_date": "2026-12-08T02:19:00+00:00",
+      "title": "Columbo",
+      "desc": "The rumpled lieutenant is invited to give a college lecture on criminology but ends up investigating the murder of one of the institution's professors."
+    },
+    {
+      "start_date": "2026-12-08T04:06:00+00:00",
+      "title": "Columbo",
+      "desc": "Columbo investigates the murder of a crime show host's rival with incriminating evidence."
+    },
+    {
+      "start_date": "2026-12-08T05:46:00+00:00",
+      "title": "Columbo",
+      "desc": "Columbo is put to the test against an equally brilliant, criminal defense lawyer who murders his rock star girlfriend."
+    },
+    {
+      "start_date": "2026-12-08T07:34:00+00:00",
+      "title": "Columbo",
+      "desc": "A police detective questions a jewelry-store owner whose late nephew had a winning lottery ticket."
+    },
+    {
+      "start_date": "2026-12-08T09:22:00+00:00",
+      "title": "Columbo",
+      "desc": "Columbo attends his nephew's wedding and as the couple get ready to leave on their honeymoon, the bride disappears; Columbo investigates and suspects his nephew may have made a few enemies on the police force."
+    },
+    {
+      "start_date": "2026-12-08T11:05:00+00:00",
+      "title": "Columbo",
+      "desc": "Columbo investigates a hit-and-run, followed by a car explosion."
+    },
+    {
+      "start_date": "2026-12-08T12:50:00+00:00",
+      "title": "Columbo",
+      "desc": "Two women kill their two-timing lover but have solid alibis; one of the women tries to seduce Columbo to keep him off her trail."
+    },
+    {
+      "start_date": "2026-12-08T14:37:00+00:00",
+      "title": "Columbo",
+      "desc": "Columbo investigates a case involving argumentative radio talk show host Fielding Chase."
+    },
+    {
+      "start_date": "2026-12-08T16:21:00+00:00",
+      "title": "Columbo",
+      "desc": "The disheveled detective sets out to solve an unusual double murder in which two men have apparently killed each other."
+    },
+    {
+      "start_date": "2026-12-08T18:06:00+00:00",
+      "title": "Columbo",
+      "desc": "The detective is put on the case of a man who murders his brother."
+    },
+    {
+      "start_date": "2026-12-08T19:51:00+00:00",
+      "title": "Columbo",
+      "desc": "Columbo matches wits with a forensics specialist, helping his girlfriend to frame her husband for a stockbroker's murder."
+    },
+    {
+      "start_date": "2026-12-08T21:37:00+00:00",
+      "title": "Columbo",
+      "desc": "The inimitable cop must prove that a flamboyant Hollywood gossip reporter was murdered by her former lover."
+    },
+    {
+      "start_date": "2026-12-08T23:19:00+00:00",
+      "title": "Columbo",
+      "desc": "A Hollywood film composer and conductor murders a talented, young musician out of jealousy."
     }
   ]
 }
